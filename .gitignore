@@ -1,0 +1,28 @@
+# Credenciales y secretos -- NUNCA subir
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Editores / IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/

@@ -1,0 +1,2875 @@
+{
+  "cubes": [
+    {
+      "connection": "Contribuyentes",
+      "catalog": "Contribuyentes",
+      "schema": "Contribuyentes",
+      "cube": "Contribuyentes",
+      "cubeUniqueName": "[Contribuyentes].[Contribuyentes].[Contribuyentes].[Contribuyentes]",
+      "dimensions": [
+        {
+          "uniqueName": "[ACTIVIDAD ECONOMICA]",
+          "name": "ACTIVIDAD ECONOMICA",
+          "caption": "ACTIVIDAD ECONÓMICA",
+          "description": "Actividad Economica",
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[ACTIVIDAD ECONOMICA.Actividad Economica]",
+              "name": "ACTIVIDAD ECONOMICA.Actividad Economica",
+              "caption": "Actividad Economica",
+              "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+              "levels": [
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA.Actividad Economica].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA.Actividad Economica]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA.Actividad Economica].[CODIGO_OPERA_FAMILIA]",
+                  "name": "CODIGO_OPERA_FAMILIA",
+                  "caption": "SECCIÓN",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA.Actividad Economica]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA.Actividad Economica].[CODIGO_OPERA_ACTIVIDAD_ECO]",
+                  "name": "CODIGO_OPERA_ACTIVIDAD_ECO",
+                  "caption": "ACTIVIDAD ECONÓMICA",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA.Actividad Economica]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA.Actividad Economica].[All ACTIVIDAD ECONOMICA.Actividad Economicas]",
+                  "name": "All ACTIVIDAD ECONOMICA.Actividad Economicas",
+                  "caption": "All ACTIVIDAD ECONOMICA.Actividad Economicas",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "description": null,
+                  "levelUniqueName": "[ACTIVIDAD ECONOMICA.Actividad Economica].[(All)]",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA.Actividad Economica]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[CLASE CONTRIBUYENTE]",
+          "name": "CLASE CONTRIBUYENTE",
+          "caption": "CLASE CONTRIBUYENTE",
+          "description": "Clase del contribuyente",
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[CLASE CONTRIBUYENTE.Clase]",
+              "name": "CLASE CONTRIBUYENTE.Clase",
+              "caption": "Clase",
+              "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE.Clase].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE.Clase]",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE.Clase].[CLASE]",
+                  "name": "CLASE",
+                  "caption": "CLASE",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE.Clase]",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE.Clase].[All CLASE CONTRIBUYENTE.Clases]",
+                  "name": "All CLASE CONTRIBUYENTE.Clases",
+                  "caption": "All CLASE CONTRIBUYENTE.Clases",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[CLASE CONTRIBUYENTE.Clase].[(All)]",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE.Clase]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[COMERCIO EXTERIOR]",
+          "name": "COMERCIO EXTERIOR",
+          "caption": "COMERCIO EXTERIOR",
+          "description": "Importadores, Exportadores, e/o",
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[COMERCIO EXTERIOR.Comercio Exterior]",
+              "name": "COMERCIO EXTERIOR.Comercio Exterior",
+              "caption": "Comercio Exterior",
+              "dimensionUniqueName": "[COMERCIO EXTERIOR]",
+              "levels": [
+                {
+                  "uniqueName": "[COMERCIO EXTERIOR.Comercio Exterior].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[COMERCIO EXTERIOR.Comercio Exterior]",
+                  "dimensionUniqueName": "[COMERCIO EXTERIOR]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[COMERCIO EXTERIOR.Comercio Exterior].[COMERCIO EXTERIOR]",
+                  "name": "COMERCIO EXTERIOR",
+                  "caption": "COMERCIO EXTERIOR",
+                  "hierarchyUniqueName": "[COMERCIO EXTERIOR.Comercio Exterior]",
+                  "dimensionUniqueName": "[COMERCIO EXTERIOR]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[COMERCIO EXTERIOR.Comercio Exterior].[All COMERCIO EXTERIOR.Comercio Exteriors]",
+                  "name": "All COMERCIO EXTERIOR.Comercio Exteriors",
+                  "caption": "All COMERCIO EXTERIOR.Comercio Exteriors",
+                  "dimensionUniqueName": "[COMERCIO EXTERIOR]",
+                  "description": null,
+                  "levelUniqueName": "[COMERCIO EXTERIOR.Comercio Exterior].[(All)]",
+                  "hierarchyUniqueName": "[COMERCIO EXTERIOR.Comercio Exterior]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[ESTADO CONTRIBUYENTE]",
+          "name": "ESTADO CONTRIBUYENTE",
+          "caption": "ESTADO CONTRIBUYENTE",
+          "description": "Estado del Contribuyente",
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[ESTADO CONTRIBUYENTE.Estado]",
+              "name": "ESTADO CONTRIBUYENTE.Estado",
+              "caption": "Estado",
+              "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE.Estado].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE.Estado]",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE.Estado].[ESTADO]",
+                  "name": "ESTADO",
+                  "caption": "ESTADO",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE.Estado]",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE.Estado].[All ESTADO CONTRIBUYENTE.Estados]",
+                  "name": "All ESTADO CONTRIBUYENTE.Estados",
+                  "caption": "All ESTADO CONTRIBUYENTE.Estados",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[ESTADO CONTRIBUYENTE.Estado].[(All)]",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE.Estado]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[FECHA INSCRIPCION]",
+          "name": "FECHA INSCRIPCION",
+          "caption": "FECHA INSCRIPCIÓN",
+          "description": "Fecha Inscripción",
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[FECHA INSCRIPCION.Fecha Inscripcion]",
+              "name": "FECHA INSCRIPCION.Fecha Inscripcion",
+              "caption": "Fecha Inscripcion",
+              "dimensionUniqueName": "[FECHA INSCRIPCION]",
+              "levels": [
+                {
+                  "uniqueName": "[FECHA INSCRIPCION.Fecha Inscripcion].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[FECHA INSCRIPCION.Fecha Inscripcion]",
+                  "dimensionUniqueName": "[FECHA INSCRIPCION]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[FECHA INSCRIPCION.Fecha Inscripcion].[DFC_ANIO_PK]",
+                  "name": "DFC_ANIO_PK",
+                  "caption": "AÑO INSCRIPCIÓN",
+                  "hierarchyUniqueName": "[FECHA INSCRIPCION.Fecha Inscripcion]",
+                  "dimensionUniqueName": "[FECHA INSCRIPCION]",
+                  "visible": true,
+                  "description": "Año Inscripción"
+                }
+              ],
+              "description": "Fecha de Inscripción Contribuyente",
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[FECHA INSCRIPCION.Fecha Inscripcion].[Todos los años]",
+                  "name": "Todos los años",
+                  "caption": "Todos los años",
+                  "dimensionUniqueName": "[FECHA INSCRIPCION]",
+                  "description": null,
+                  "levelUniqueName": "[FECHA INSCRIPCION.Fecha Inscripcion].[(All)]",
+                  "hierarchyUniqueName": "[FECHA INSCRIPCION.Fecha Inscripcion]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[TIPO CONTRIBUYENTE]",
+          "name": "TIPO CONTRIBUYENTE",
+          "caption": "TIPO CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[TIPO CONTRIBUYENTE.Tipo]",
+              "name": "TIPO CONTRIBUYENTE.Tipo",
+              "caption": "Tipo",
+              "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE.Tipo].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE.Tipo]",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE.Tipo].[TIPO]",
+                  "name": "TIPO",
+                  "caption": "TIPO",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE.Tipo]",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE.Tipo].[SUBTIPO]",
+                  "name": "SUBTIPO",
+                  "caption": "SUBTIPO",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE.Tipo]",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE.Tipo].[All TIPO CONTRIBUYENTE.Tipos]",
+                  "name": "All TIPO CONTRIBUYENTE.Tipos",
+                  "caption": "All TIPO CONTRIBUYENTE.Tipos",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[TIPO CONTRIBUYENTE.Tipo].[(All)]",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE.Tipo]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[UBICACION GEOGRAFICA]",
+          "name": "UBICACION GEOGRAFICA",
+          "caption": "UBICACIÓN GEOGRÁFICA",
+          "description": "Ubicación por Provincia y Cantón",
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[UBICACION GEOGRAFICA.Ubicacion]",
+              "name": "UBICACION GEOGRAFICA.Ubicacion",
+              "caption": "Ubicacion",
+              "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+              "levels": [
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA.Ubicacion].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA.Ubicacion]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA.Ubicacion].[PROVINCIA]",
+                  "name": "PROVINCIA",
+                  "caption": "PROVINCIA",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA.Ubicacion]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": "Provincia"
+                },
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA.Ubicacion].[CANTÓN]",
+                  "name": "CANTÓN",
+                  "caption": "CANTÓN",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA.Ubicacion]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": "Cantón"
+                }
+              ],
+              "description": "Ubicación Geográfica",
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA.Ubicacion].[All UBICACION GEOGRAFICA.Ubicacions]",
+                  "name": "All UBICACION GEOGRAFICA.Ubicacions",
+                  "caption": "All UBICACION GEOGRAFICA.Ubicacions",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "description": null,
+                  "levelUniqueName": "[UBICACION GEOGRAFICA.Ubicacion].[(All)]",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA.Ubicacion]"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "uniqueName": "[Measures].[TOTAL RUCS]",
+          "name": "TOTAL RUCS",
+          "caption": "TOTAL RUCS",
+          "dimensionUniqueName": "[Measures]",
+          "description": "NUMERO RUCS",
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        }
+      ]
+    },
+    {
+      "connection": "declaracion101",
+      "catalog": "Declaracion",
+      "schema": "Declaracion",
+      "cube": "D101",
+      "cubeUniqueName": "[declaracion101].[Declaracion].[Declaracion].[D101]",
+      "dimensions": [
+        {
+          "uniqueName": "[ACTIVIDAD ECONOMICA]",
+          "name": "ACTIVIDAD ECONOMICA",
+          "caption": "ACTIVIDAD ECONÓMICA",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[ACTIVIDAD ECONOMICA]",
+              "name": "ACTIVIDAD ECONOMICA",
+              "caption": "ACTIVIDAD ECONÓMICA",
+              "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+              "levels": [
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[CODIGO_OPERA_FAMILIA]",
+                  "name": "CODIGO_OPERA_FAMILIA",
+                  "caption": "SECCIÓN",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[CODIGO_OPERA_ACTIVIDAD_ECO]",
+                  "name": "CODIGO_OPERA_ACTIVIDAD_ECO",
+                  "caption": "ACTIVIDAD ECONÓMICA",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[All ACTIVIDAD ECONOMICAs]",
+                  "name": "All ACTIVIDAD ECONOMICAs",
+                  "caption": "All ACTIVIDAD ECONOMICAs",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "description": null,
+                  "levelUniqueName": "[ACTIVIDAD ECONOMICA].[(All)]",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[ANIO FISCAL]",
+          "name": "ANIO FISCAL",
+          "caption": "ANIO FISCAL",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[ANIO FISCAL]",
+              "name": "ANIO FISCAL",
+              "caption": "ANIO FISCAL",
+              "dimensionUniqueName": "[ANIO FISCAL]",
+              "levels": [
+                {
+                  "uniqueName": "[ANIO FISCAL].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[ANIO FISCAL]",
+                  "dimensionUniqueName": "[ANIO FISCAL]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ANIO FISCAL].[ANIO FISCAL]",
+                  "name": "ANIO FISCAL",
+                  "caption": "ANIO FISCAL",
+                  "hierarchyUniqueName": "[ANIO FISCAL]",
+                  "dimensionUniqueName": "[ANIO FISCAL]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[ANIO FISCAL].[All ANIO FISCALs]",
+                  "name": "All ANIO FISCALs",
+                  "caption": "All ANIO FISCALs",
+                  "dimensionUniqueName": "[ANIO FISCAL]",
+                  "description": null,
+                  "levelUniqueName": "[ANIO FISCAL].[(All)]",
+                  "hierarchyUniqueName": "[ANIO FISCAL]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[CLASE CONTRIBUYENTE]",
+          "name": "CLASE CONTRIBUYENTE",
+          "caption": "CLASE CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[CLASE CONTRIBUYENTE]",
+              "name": "CLASE CONTRIBUYENTE",
+              "caption": "CLASE CONTRIBUYENTE",
+              "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE].[CLASE CONTRIBUYENTE]",
+                  "name": "CLASE CONTRIBUYENTE",
+                  "caption": "CLASE CONTRIBUYENTE",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE].[All CLASE CONTRIBUYENTEs]",
+                  "name": "All CLASE CONTRIBUYENTEs",
+                  "caption": "All CLASE CONTRIBUYENTEs",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[CLASE CONTRIBUYENTE].[(All)]",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[ESTADO CONTRIBUYENTE]",
+          "name": "ESTADO CONTRIBUYENTE",
+          "caption": "ESTADO CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[ESTADO CONTRIBUYENTE]",
+              "name": "ESTADO CONTRIBUYENTE",
+              "caption": "ESTADO CONTRIBUYENTE",
+              "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE].[ESTADO CONTRIBUYENTE]",
+                  "name": "ESTADO CONTRIBUYENTE",
+                  "caption": "ESTADO CONTRIBUYENTE",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE].[All ESTADO CONTRIBUYENTEs]",
+                  "name": "All ESTADO CONTRIBUYENTEs",
+                  "caption": "All ESTADO CONTRIBUYENTEs",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[ESTADO CONTRIBUYENTE].[(All)]",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[GRAN CONTRIBUYENTE]",
+          "name": "GRAN CONTRIBUYENTE",
+          "caption": "GRAN CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[GRAN CONTRIBUYENTE]",
+              "name": "GRAN CONTRIBUYENTE",
+              "caption": "GRAN CONTRIBUYENTE",
+              "dimensionUniqueName": "[GRAN CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[GRAN CONTRIBUYENTE].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[GRAN CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[GRAN CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[GRAN CONTRIBUYENTE].[GRAN CONTRIBUYENTE]",
+                  "name": "GRAN CONTRIBUYENTE",
+                  "caption": "GRAN CONTRIBUYENTE",
+                  "hierarchyUniqueName": "[GRAN CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[GRAN CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[GRAN CONTRIBUYENTE].[All GRAN CONTRIBUYENTEs]",
+                  "name": "All GRAN CONTRIBUYENTEs",
+                  "caption": "All GRAN CONTRIBUYENTEs",
+                  "dimensionUniqueName": "[GRAN CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[GRAN CONTRIBUYENTE].[(All)]",
+                  "hierarchyUniqueName": "[GRAN CONTRIBUYENTE]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[PERTENECE GRUPO ECONOMICO]",
+          "name": "PERTENECE GRUPO ECONOMICO",
+          "caption": "PERTENECE GRUPO ECONOMICO",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[PERTENECE GRUPO ECONOMICO]",
+              "name": "PERTENECE GRUPO ECONOMICO",
+              "caption": "PERTENECE GRUPO ECONOMICO",
+              "dimensionUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+              "levels": [
+                {
+                  "uniqueName": "[PERTENECE GRUPO ECONOMICO].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+                  "dimensionUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[PERTENECE GRUPO ECONOMICO].[PERTENECE GRUPO ECONOMICO]",
+                  "name": "PERTENECE GRUPO ECONOMICO",
+                  "caption": "PERTENECE GRUPO ECONOMICO",
+                  "hierarchyUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+                  "dimensionUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[PERTENECE GRUPO ECONOMICO].[All PERTENECE GRUPO ECONOMICOs]",
+                  "name": "All PERTENECE GRUPO ECONOMICOs",
+                  "caption": "All PERTENECE GRUPO ECONOMICOs",
+                  "dimensionUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+                  "description": null,
+                  "levelUniqueName": "[PERTENECE GRUPO ECONOMICO].[(All)]",
+                  "hierarchyUniqueName": "[PERTENECE GRUPO ECONOMICO]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[TIPO CONTRIBUYENTE]",
+          "name": "TIPO CONTRIBUYENTE",
+          "caption": "TIPO CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[TIPO CONTRIBUYENTE]",
+              "name": "TIPO CONTRIBUYENTE",
+              "caption": "TIPO CONTRIBUYENTE",
+              "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE].[TIPO CONTRIBUYENTE]",
+                  "name": "TIPO CONTRIBUYENTE",
+                  "caption": "TIPO CONTRIBUYENTE",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE].[All TIPO CONTRIBUYENTEs]",
+                  "name": "All TIPO CONTRIBUYENTEs",
+                  "caption": "All TIPO CONTRIBUYENTEs",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[TIPO CONTRIBUYENTE].[(All)]",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[UBICACION GEOGRAFICA]",
+          "name": "UBICACION GEOGRAFICA",
+          "caption": "UBICACION GEOGRAFICA",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[UBICACION GEOGRAFICA]",
+              "name": "UBICACION GEOGRAFICA",
+              "caption": "UBICACION GEOGRAFICA",
+              "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+              "levels": [
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA].[PROVINCIA]",
+                  "name": "PROVINCIA",
+                  "caption": "PROVINCIA",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA].[CANTON]",
+                  "name": "CANTON",
+                  "caption": "CANTON",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA].[All UBICACION GEOGRAFICAs]",
+                  "name": "All UBICACION GEOGRAFICAs",
+                  "caption": "All UBICACION GEOGRAFICAs",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "description": null,
+                  "levelUniqueName": "[UBICACION GEOGRAFICA].[(All)]",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA]"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "uniqueName": "[Measures].[TOTAL DEL ACTIVO (399)]",
+          "name": "TOTAL DEL ACTIVO (399)",
+          "caption": "TOTAL DEL ACTIVO (399)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[TOTAL DEL PASIVO (499)]",
+          "name": "TOTAL DEL PASIVO (499)",
+          "caption": "TOTAL DEL PASIVO (499)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[TOTAL PATRIMONIO NETO (598)]",
+          "name": "TOTAL PATRIMONIO NETO (598)",
+          "caption": "TOTAL PATRIMONIO NETO (598)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[TOTAL PASIVO Y PATRIMONIO (599)]",
+          "name": "TOTAL PASIVO Y PATRIMONIO (599)",
+          "caption": "TOTAL PASIVO Y PATRIMONIO (599)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[TOTAL INGRESOS (699)]",
+          "name": "TOTAL INGRESOS (699)",
+          "caption": "TOTAL INGRESOS (699)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VENTAS NETAS LOCALES 12% (601)]",
+          "name": "VENTAS NETAS LOCALES 12% (601)",
+          "caption": "VENTAS NETAS LOCALES 12% (601)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VENTAS NETAS LOCALES  0% (602)]",
+          "name": "VENTAS NETAS LOCALES  0% (602)",
+          "caption": "VENTAS NETAS LOCALES  0% (602)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[EXPORTACIONES NETAS (603)]",
+          "name": "EXPORTACIONES NETAS (603)",
+          "caption": "EXPORTACIONES NETAS (603)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[TOTAL COSTOS (797)]",
+          "name": "TOTAL COSTOS (797)",
+          "caption": "TOTAL COSTOS (797)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[TOTAL GASTOS (798)]",
+          "name": "TOTAL GASTOS (798)",
+          "caption": "TOTAL GASTOS (798)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[UTILIDAD DEL EJERCICIO (801)]",
+          "name": "UTILIDAD DEL EJERCICIO (801)",
+          "caption": "UTILIDAD DEL EJERCICIO (801)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[PERDIDA DEL EJERCICIO (802)]",
+          "name": "PERDIDA DEL EJERCICIO (802)",
+          "caption": "PERDIDA DEL EJERCICIO (802)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[15% PART TRABAJADORES (803)]",
+          "name": "15% PART TRABAJADORES (803)",
+          "caption": "15% PART TRABAJADORES (803)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[100% DIVIDENDOS EXENTOS (804)]",
+          "name": "100% DIVIDENDOS EXENTOS (804)",
+          "caption": "100% DIVIDENDOS EXENTOS (804)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[100% OTRAS RENTAS EXENTAS (805)]",
+          "name": "100% OTRAS RENTAS EXENTAS (805)",
+          "caption": "100% OTRAS RENTAS EXENTAS (805)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[100% OTRAS RTAS EXENTAS COPCI (806)]",
+          "name": "100% OTRAS RTAS EXENTAS COPCI (806)",
+          "caption": "100% OTRAS RTAS EXENTAS COPCI (806)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[GASTOS NO DEDUC LOCALES (807)]",
+          "name": "GASTOS NO DEDUC LOCALES (807)",
+          "caption": "GASTOS NO DEDUC LOCALES (807)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[GASTOS NO DEDUC EXTERIOR (808)]",
+          "name": "GASTOS NO DEDUC EXTERIOR (808)",
+          "caption": "GASTOS NO DEDUC EXTERIOR (808)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[GASTOS INGRESOS EXENTOS (809)]",
+          "name": "GASTOS INGRESOS EXENTOS (809)",
+          "caption": "GASTOS INGRESOS EXENTOS (809)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[DEDUCC POR LEYES ESPECIALES (812)]",
+          "name": "DEDUCC POR LEYES ESPECIALES (812)",
+          "caption": "DEDUCC POR LEYES ESPECIALES (812)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[DEDUCC ESPECIALES DEL COPCI (813)]",
+          "name": "DEDUCC ESPECIALES DEL COPCI (813)",
+          "caption": "DEDUCC ESPECIALES DEL COPCI (813)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[DEDUCC INCREM NETO DE EMPLEADOS (815)]",
+          "name": "DEDUCC INCREM NETO DE EMPLEADOS (815)",
+          "caption": "DEDUCC INCREM NETO DE EMPLEADOS (815)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[DEDUCC TRABAJ DISCAPACIDAD (816)]",
+          "name": "DEDUCC TRABAJ DISCAPACIDAD (816)",
+          "caption": "DEDUCC TRABAJ DISCAPACIDAD (816)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[UTILIDAD GRAVABLE (819)]",
+          "name": "UTILIDAD GRAVABLE (819)",
+          "caption": "UTILIDAD GRAVABLE (819)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[PERDIDA (829)]",
+          "name": "PERDIDA (829)",
+          "caption": "PERDIDA (829)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[UTILIDAD A REINV Y CAPITALIZAR (831)]",
+          "name": "UTILIDAD A REINV Y CAPITALIZAR (831)",
+          "caption": "UTILIDAD A REINV Y CAPITALIZAR (831)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[TOTAL IMPUESTO CAUSADO (839)]",
+          "name": "TOTAL IMPUESTO CAUSADO (839)",
+          "caption": "TOTAL IMPUESTO CAUSADO (839)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        }
+      ]
+    },
+    {
+      "connection": "declaracion103",
+      "catalog": "Declaracion",
+      "schema": "Declaracion",
+      "cube": "D103",
+      "cubeUniqueName": "[declaracion103].[Declaracion].[Declaracion].[D103]",
+      "dimensions": [
+        {
+          "uniqueName": "[ACTIVIDAD ECONOMICA]",
+          "name": "ACTIVIDAD ECONOMICA",
+          "caption": "ACTIVIDAD ECONÓMICA",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[ACTIVIDAD ECONOMICA]",
+              "name": "ACTIVIDAD ECONOMICA",
+              "caption": "ACTIVIDAD ECONÓMICA",
+              "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+              "levels": [
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[CODIGO_OPERA_FAMILIA]",
+                  "name": "CODIGO_OPERA_FAMILIA",
+                  "caption": "SECCIÓN",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[CODIGO_OPERA_ACTIVIDAD_ECO]",
+                  "name": "CODIGO_OPERA_ACTIVIDAD_ECO",
+                  "caption": "ACTIVIDAD ECONÓMICA",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[All ACTIVIDAD ECONOMICAs]",
+                  "name": "All ACTIVIDAD ECONOMICAs",
+                  "caption": "All ACTIVIDAD ECONOMICAs",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "description": null,
+                  "levelUniqueName": "[ACTIVIDAD ECONOMICA].[(All)]",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[CLASE CONTRIBUYENTE]",
+          "name": "CLASE CONTRIBUYENTE",
+          "caption": "CLASE CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[CLASE CONTRIBUYENTE.Clase]",
+              "name": "CLASE CONTRIBUYENTE.Clase",
+              "caption": "Clase",
+              "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE.Clase].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE.Clase]",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE.Clase].[CLASE]",
+                  "name": "CLASE",
+                  "caption": "CLASE",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE.Clase]",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE.Clase].[All CLASE CONTRIBUYENTE.Clases]",
+                  "name": "All CLASE CONTRIBUYENTE.Clases",
+                  "caption": "All CLASE CONTRIBUYENTE.Clases",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[CLASE CONTRIBUYENTE.Clase].[(All)]",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE.Clase]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[COMERCIO EXTERIOR]",
+          "name": "COMERCIO EXTERIOR",
+          "caption": "COMERCIO EXTERIOR",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[COMERCIO EXTERIOR.Comercio Exterior]",
+              "name": "COMERCIO EXTERIOR.Comercio Exterior",
+              "caption": "Comercio Exterior",
+              "dimensionUniqueName": "[COMERCIO EXTERIOR]",
+              "levels": [
+                {
+                  "uniqueName": "[COMERCIO EXTERIOR.Comercio Exterior].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[COMERCIO EXTERIOR.Comercio Exterior]",
+                  "dimensionUniqueName": "[COMERCIO EXTERIOR]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[COMERCIO EXTERIOR.Comercio Exterior].[COMERCIO EXTERIOR]",
+                  "name": "COMERCIO EXTERIOR",
+                  "caption": "COMERCIO EXTERIOR",
+                  "hierarchyUniqueName": "[COMERCIO EXTERIOR.Comercio Exterior]",
+                  "dimensionUniqueName": "[COMERCIO EXTERIOR]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[COMERCIO EXTERIOR.Comercio Exterior].[All COMERCIO EXTERIOR.Comercio Exteriors]",
+                  "name": "All COMERCIO EXTERIOR.Comercio Exteriors",
+                  "caption": "All COMERCIO EXTERIOR.Comercio Exteriors",
+                  "dimensionUniqueName": "[COMERCIO EXTERIOR]",
+                  "description": null,
+                  "levelUniqueName": "[COMERCIO EXTERIOR.Comercio Exterior].[(All)]",
+                  "hierarchyUniqueName": "[COMERCIO EXTERIOR.Comercio Exterior]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[ESTADO CONTRIBUYENTE]",
+          "name": "ESTADO CONTRIBUYENTE",
+          "caption": "ESTADO CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[ESTADO CONTRIBUYENTE.Estado]",
+              "name": "ESTADO CONTRIBUYENTE.Estado",
+              "caption": "Estado",
+              "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE.Estado].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE.Estado]",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE.Estado].[ESTADO]",
+                  "name": "ESTADO",
+                  "caption": "ESTADO",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE.Estado]",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE.Estado].[All ESTADO CONTRIBUYENTE.Estados]",
+                  "name": "All ESTADO CONTRIBUYENTE.Estados",
+                  "caption": "All ESTADO CONTRIBUYENTE.Estados",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[ESTADO CONTRIBUYENTE.Estado].[(All)]",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE.Estado]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[PERIODO FISCAL]",
+          "name": "PERIODO FISCAL",
+          "caption": "PERÍODO FISCAL",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[PERIODO FISCAL.Periodo]",
+              "name": "PERIODO FISCAL.Periodo",
+              "caption": "Periodo",
+              "dimensionUniqueName": "[PERIODO FISCAL]",
+              "levels": [
+                {
+                  "uniqueName": "[PERIODO FISCAL.Periodo].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[PERIODO FISCAL.Periodo]",
+                  "dimensionUniqueName": "[PERIODO FISCAL]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[PERIODO FISCAL.Periodo].[ANIO_FISCAL]",
+                  "name": "ANIO_FISCAL",
+                  "caption": "AÑO FISCAL",
+                  "hierarchyUniqueName": "[PERIODO FISCAL.Periodo]",
+                  "dimensionUniqueName": "[PERIODO FISCAL]",
+                  "visible": true,
+                  "description": "Anio Fiscal"
+                },
+                {
+                  "uniqueName": "[PERIODO FISCAL.Periodo].[MES_FISCAL]",
+                  "name": "MES_FISCAL",
+                  "caption": "MES FISCAL",
+                  "hierarchyUniqueName": "[PERIODO FISCAL.Periodo]",
+                  "dimensionUniqueName": "[PERIODO FISCAL]",
+                  "visible": true,
+                  "description": "Mes Fiscal"
+                }
+              ],
+              "description": "Anio y Mes Fiscal",
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[PERIODO FISCAL.Periodo].[All PERIODO FISCAL.Periodos]",
+                  "name": "All PERIODO FISCAL.Periodos",
+                  "caption": "All PERIODO FISCAL.Periodos",
+                  "dimensionUniqueName": "[PERIODO FISCAL]",
+                  "description": null,
+                  "levelUniqueName": "[PERIODO FISCAL.Periodo].[(All)]",
+                  "hierarchyUniqueName": "[PERIODO FISCAL.Periodo]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[TIPO CONTRIBUYENTE]",
+          "name": "TIPO CONTRIBUYENTE",
+          "caption": "TIPO CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[TIPO CONTRIBUYENTE.Tipo]",
+              "name": "TIPO CONTRIBUYENTE.Tipo",
+              "caption": "Tipo",
+              "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE.Tipo].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE.Tipo]",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE.Tipo].[TIPO]",
+                  "name": "TIPO",
+                  "caption": "TIPO",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE.Tipo]",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE.Tipo].[SUBTIPO]",
+                  "name": "SUBTIPO",
+                  "caption": "SUBTIPO",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE.Tipo]",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE.Tipo].[All TIPO CONTRIBUYENTE.Tipos]",
+                  "name": "All TIPO CONTRIBUYENTE.Tipos",
+                  "caption": "All TIPO CONTRIBUYENTE.Tipos",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[TIPO CONTRIBUYENTE.Tipo].[(All)]",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE.Tipo]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[UBICACION GEOGRAFICA]",
+          "name": "UBICACION GEOGRAFICA",
+          "caption": "UBICACIÓN GEOGRÁFICA",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[UBICACION GEOGRAFICA.Ubicacion]",
+              "name": "UBICACION GEOGRAFICA.Ubicacion",
+              "caption": "Ubicacion",
+              "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+              "levels": [
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA.Ubicacion].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA.Ubicacion]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA.Ubicacion].[PROVINCIA]",
+                  "name": "PROVINCIA",
+                  "caption": "PROVINCIA",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA.Ubicacion]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": "Provincia"
+                },
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA.Ubicacion].[CANTON]",
+                  "name": "CANTON",
+                  "caption": "CANTÓN",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA.Ubicacion]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": "Cantón"
+                }
+              ],
+              "description": "Ubicación Geográfica",
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA.Ubicacion].[All UBICACION GEOGRAFICA.Ubicacions]",
+                  "name": "All UBICACION GEOGRAFICA.Ubicacions",
+                  "caption": "All UBICACION GEOGRAFICA.Ubicacions",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "description": null,
+                  "levelUniqueName": "[UBICACION GEOGRAFICA.Ubicacion].[(All)]",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA.Ubicacion]"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "uniqueName": "[Measures].[270 EN RELACION DE DEPENDENCIA]",
+          "name": "270 EN RELACION DE DEPENDENCIA",
+          "caption": "270 EN RELACION DE DEPENDENCIA",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[320 HONORARIOS PROFESIONALES ]",
+          "name": "320 HONORARIOS PROFESIONALES ",
+          "caption": "320 HONORARIOS PROFESIONALES ",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[500 PREDOMINA EL INTELECTO]",
+          "name": "500 PREDOMINA EL INTELECTO",
+          "caption": "500 PREDOMINA EL INTELECTO",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[520 PREDOMINA MANO DE OBRA]",
+          "name": "520 PREDOMINA MANO DE OBRA",
+          "caption": "520 PREDOMINA MANO DE OBRA",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[535 UTILIZACION O APROVECHAMIENTO DE LA IMAGEN O RENOMBRE]",
+          "name": "535 UTILIZACION O APROVECHAMIENTO DE LA IMAGEN O RENOMBRE",
+          "caption": "535 UTILIZACION O APROVECHAMIENTO DE LA IMAGEN O RENOMBRE",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[830 PUBLICIDAD Y COMUNICACION]",
+          "name": "830 PUBLICIDAD Y COMUNICACION",
+          "caption": "830 PUBLICIDAD Y COMUNICACION",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[860 TRANSPORTE PRIVADO DE PASAJEROS O SERVICIO PUBLICO O PRIVADO DE CARGA]",
+          "name": "860 TRANSPORTE PRIVADO DE PASAJEROS O SERVICIO PUBLICO O PRIVADO DE CARGA",
+          "caption": "860 TRANSPORTE PRIVADO DE PASAJEROS O SERVICIO PUBLICO O PRIVADO DE CARGA",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[900 ARRENDAMIENTO MERCANTIL]",
+          "name": "900 ARRENDAMIENTO MERCANTIL",
+          "caption": "900 ARRENDAMIENTO MERCANTIL",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[920 ARRENDAMIENTO BIENES INMUEBLES]",
+          "name": "920 ARRENDAMIENTO BIENES INMUEBLES",
+          "caption": "920 ARRENDAMIENTO BIENES INMUEBLES",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[960 RENDIMIENTOS FINANCIEROS]",
+          "name": "960 RENDIMIENTOS FINANCIEROS",
+          "caption": "960 RENDIMIENTOS FINANCIEROS",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[965 RENDIMIENTOS FINANCIEROS  ENTRE INST. DEL SISTEMA FINANCIERO Y ENTIDADES EPS]",
+          "name": "965 RENDIMIENTOS FINANCIEROS  ENTRE INST. DEL SISTEMA FINANCIERO Y ENTIDADES EPS",
+          "caption": "965 RENDIMIENTOS FINANCIEROS  ENTRE INST. DEL SISTEMA FINANCIERO Y ENTIDADES EPS",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[1250 LOTERIAS, RIFAS, APUESTAS Y SIMILARES]",
+          "name": "1250 LOTERIAS, RIFAS, APUESTAS Y SIMILARES",
+          "caption": "1250 LOTERIAS, RIFAS, APUESTAS Y SIMILARES",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[1282 IMPUESTO UNICO A LA EXP. BANANO DE PRODUCCION PROPIA - COMP. 1]",
+          "name": "1282 IMPUESTO UNICO A LA EXP. BANANO DE PRODUCCION PROPIA - COMP. 1",
+          "caption": "1282 IMPUESTO UNICO A LA EXP. BANANO DE PRODUCCION PROPIA - COMP. 1",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[1285 IMPUESTO UNICO A LA EXP. BANANO DE PRODUCCION PROPIA - COMP. 2]",
+          "name": "1285 IMPUESTO UNICO A LA EXP. BANANO DE PRODUCCION PROPIA - COMP. 2",
+          "caption": "1285 IMPUESTO UNICO A LA EXP. BANANO DE PRODUCCION PROPIA - COMP. 2",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[1288 IMPUESTO UNICO A LA EXP. BANANO PRODUCIDO POR TERCEROS]",
+          "name": "1288 IMPUESTO UNICO A LA EXP. BANANO PRODUCIDO POR TERCEROS",
+          "caption": "1288 IMPUESTO UNICO A LA EXP. BANANO PRODUCIDO POR TERCEROS",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[1292 COMPRA LOCAL DE BANANO A PRODUCTOR]",
+          "name": "1292 COMPRA LOCAL DE BANANO A PRODUCTOR",
+          "caption": "1292 COMPRA LOCAL DE BANANO A PRODUCTOR",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[1298 LIQUIDACION IMPUESTO UNICO A LA VENTA LOCAL DE BANANO DE PRODUCCION PROPIA]",
+          "name": "1298 LIQUIDACION IMPUESTO UNICO A LA VENTA LOCAL DE BANANO DE PRODUCCION PROPIA",
+          "caption": "1298 LIQUIDACION IMPUESTO UNICO A LA VENTA LOCAL DE BANANO DE PRODUCCION PROPIA",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[1430 RETENCIONES APLICABLES 1%]",
+          "name": "1430 RETENCIONES APLICABLES 1%",
+          "caption": "1430 RETENCIONES APLICABLES 1%",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[1450 RETENCIONES APLICABLES 2%]",
+          "name": "1450 RETENCIONES APLICABLES 2%",
+          "caption": "1450 RETENCIONES APLICABLES 2%",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[1470 RETENCIONES APLICABLES 8%]",
+          "name": "1470 RETENCIONES APLICABLES 8%",
+          "caption": "1470 RETENCIONES APLICABLES 8%",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[1495 RETENCIONES APLICABLES  OTROS PORCENTAJES]",
+          "name": "1495 RETENCIONES APLICABLES  OTROS PORCENTAJES",
+          "caption": "1495 RETENCIONES APLICABLES  OTROS PORCENTAJES",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[2010 TOTAL DE RETENCIONES]",
+          "name": "2010 TOTAL DE RETENCIONES",
+          "caption": "2010 TOTAL DE RETENCIONES",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[2410 TOTAL PAGADO]",
+          "name": "2410 TOTAL PAGADO",
+          "caption": "2410 TOTAL PAGADO",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[DOBLE_TRIBUTACION]",
+          "name": "DOBLE_TRIBUTACION",
+          "caption": "DOBLE_TRIBUTACION",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[SIN_DOBLE_TRIBUTACION]",
+          "name": "SIN_DOBLE_TRIBUTACION",
+          "caption": "SIN_DOBLE_TRIBUTACION",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[PARAISO_FISCAL_ESPECIAL]",
+          "name": "PARAISO_FISCAL_ESPECIAL",
+          "caption": "PARAISO_FISCAL_ESPECIAL",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        }
+      ]
+    },
+    {
+      "connection": "declaracion104",
+      "catalog": "Declaracion",
+      "schema": "Declaracion",
+      "cube": "D104",
+      "cubeUniqueName": "[declaracion104].[Declaracion].[Declaracion].[D104]",
+      "dimensions": [
+        {
+          "uniqueName": "[ACTIVIDAD ECONOMICA]",
+          "name": "ACTIVIDAD ECONOMICA",
+          "caption": "ACTIVIDAD ECONÓMICA",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[ACTIVIDAD ECONOMICA]",
+              "name": "ACTIVIDAD ECONOMICA",
+              "caption": "ACTIVIDAD ECONÓMICA",
+              "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+              "levels": [
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[CODIGO_OPERA_FAMILIA]",
+                  "name": "CODIGO_OPERA_FAMILIA",
+                  "caption": "SECCIÓN",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[CODIGO_OPERA_ACTIVIDAD_ECO]",
+                  "name": "CODIGO_OPERA_ACTIVIDAD_ECO",
+                  "caption": "ACTIVIDAD ECONÓMICA",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[ACTIVIDAD ECONOMICA].[All ACTIVIDAD ECONOMICAs]",
+                  "name": "All ACTIVIDAD ECONOMICAs",
+                  "caption": "All ACTIVIDAD ECONOMICAs",
+                  "dimensionUniqueName": "[ACTIVIDAD ECONOMICA]",
+                  "description": null,
+                  "levelUniqueName": "[ACTIVIDAD ECONOMICA].[(All)]",
+                  "hierarchyUniqueName": "[ACTIVIDAD ECONOMICA]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[ANIO FISCAL]",
+          "name": "ANIO FISCAL",
+          "caption": "ANIO FISCAL",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[ANIO FISCAL]",
+              "name": "ANIO FISCAL",
+              "caption": "ANIO FISCAL",
+              "dimensionUniqueName": "[ANIO FISCAL]",
+              "levels": [
+                {
+                  "uniqueName": "[ANIO FISCAL].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[ANIO FISCAL]",
+                  "dimensionUniqueName": "[ANIO FISCAL]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ANIO FISCAL].[ANIO FISCAL]",
+                  "name": "ANIO FISCAL",
+                  "caption": "ANIO FISCAL",
+                  "hierarchyUniqueName": "[ANIO FISCAL]",
+                  "dimensionUniqueName": "[ANIO FISCAL]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ANIO FISCAL].[MES FISCAL]",
+                  "name": "MES FISCAL",
+                  "caption": "MES FISCAL",
+                  "hierarchyUniqueName": "[ANIO FISCAL]",
+                  "dimensionUniqueName": "[ANIO FISCAL]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[ANIO FISCAL].[All ANIO FISCALs]",
+                  "name": "All ANIO FISCALs",
+                  "caption": "All ANIO FISCALs",
+                  "dimensionUniqueName": "[ANIO FISCAL]",
+                  "description": null,
+                  "levelUniqueName": "[ANIO FISCAL].[(All)]",
+                  "hierarchyUniqueName": "[ANIO FISCAL]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[CLASE CONTRIBUYENTE]",
+          "name": "CLASE CONTRIBUYENTE",
+          "caption": "CLASE CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[CLASE CONTRIBUYENTE]",
+              "name": "CLASE CONTRIBUYENTE",
+              "caption": "CLASE CONTRIBUYENTE",
+              "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE].[CLASE CONTRIBUYENTE]",
+                  "name": "CLASE CONTRIBUYENTE",
+                  "caption": "CLASE CONTRIBUYENTE",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[CLASE CONTRIBUYENTE].[All CLASE CONTRIBUYENTEs]",
+                  "name": "All CLASE CONTRIBUYENTEs",
+                  "caption": "All CLASE CONTRIBUYENTEs",
+                  "dimensionUniqueName": "[CLASE CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[CLASE CONTRIBUYENTE].[(All)]",
+                  "hierarchyUniqueName": "[CLASE CONTRIBUYENTE]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[ESTADO CONTRIBUYENTE]",
+          "name": "ESTADO CONTRIBUYENTE",
+          "caption": "ESTADO CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[ESTADO CONTRIBUYENTE]",
+              "name": "ESTADO CONTRIBUYENTE",
+              "caption": "ESTADO CONTRIBUYENTE",
+              "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE].[ESTADO CONTRIBUYENTE]",
+                  "name": "ESTADO CONTRIBUYENTE",
+                  "caption": "ESTADO CONTRIBUYENTE",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[ESTADO CONTRIBUYENTE].[All ESTADO CONTRIBUYENTEs]",
+                  "name": "All ESTADO CONTRIBUYENTEs",
+                  "caption": "All ESTADO CONTRIBUYENTEs",
+                  "dimensionUniqueName": "[ESTADO CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[ESTADO CONTRIBUYENTE].[(All)]",
+                  "hierarchyUniqueName": "[ESTADO CONTRIBUYENTE]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[GRAN CONTRIBUYENTE]",
+          "name": "GRAN CONTRIBUYENTE",
+          "caption": "GRAN CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[GRAN CONTRIBUYENTE]",
+              "name": "GRAN CONTRIBUYENTE",
+              "caption": "GRAN CONTRIBUYENTE",
+              "dimensionUniqueName": "[GRAN CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[GRAN CONTRIBUYENTE].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[GRAN CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[GRAN CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[GRAN CONTRIBUYENTE].[GRAN CONTRIBUYENTE]",
+                  "name": "GRAN CONTRIBUYENTE",
+                  "caption": "GRAN CONTRIBUYENTE",
+                  "hierarchyUniqueName": "[GRAN CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[GRAN CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[GRAN CONTRIBUYENTE].[All GRAN CONTRIBUYENTEs]",
+                  "name": "All GRAN CONTRIBUYENTEs",
+                  "caption": "All GRAN CONTRIBUYENTEs",
+                  "dimensionUniqueName": "[GRAN CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[GRAN CONTRIBUYENTE].[(All)]",
+                  "hierarchyUniqueName": "[GRAN CONTRIBUYENTE]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[PERTENECE GRUPO ECONOMICO]",
+          "name": "PERTENECE GRUPO ECONOMICO",
+          "caption": "PERTENECE GRUPO ECONOMICO",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[PERTENECE GRUPO ECONOMICO]",
+              "name": "PERTENECE GRUPO ECONOMICO",
+              "caption": "PERTENECE GRUPO ECONOMICO",
+              "dimensionUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+              "levels": [
+                {
+                  "uniqueName": "[PERTENECE GRUPO ECONOMICO].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+                  "dimensionUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[PERTENECE GRUPO ECONOMICO].[PERTENECE GRUPO ECONOMICO]",
+                  "name": "PERTENECE GRUPO ECONOMICO",
+                  "caption": "PERTENECE GRUPO ECONOMICO",
+                  "hierarchyUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+                  "dimensionUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[PERTENECE GRUPO ECONOMICO].[All PERTENECE GRUPO ECONOMICOs]",
+                  "name": "All PERTENECE GRUPO ECONOMICOs",
+                  "caption": "All PERTENECE GRUPO ECONOMICOs",
+                  "dimensionUniqueName": "[PERTENECE GRUPO ECONOMICO]",
+                  "description": null,
+                  "levelUniqueName": "[PERTENECE GRUPO ECONOMICO].[(All)]",
+                  "hierarchyUniqueName": "[PERTENECE GRUPO ECONOMICO]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[TIPO CONTRIBUYENTE]",
+          "name": "TIPO CONTRIBUYENTE",
+          "caption": "TIPO CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[TIPO CONTRIBUYENTE]",
+              "name": "TIPO CONTRIBUYENTE",
+              "caption": "TIPO CONTRIBUYENTE",
+              "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE].[TIPO CONTRIBUYENTE]",
+                  "name": "TIPO CONTRIBUYENTE",
+                  "caption": "TIPO CONTRIBUYENTE",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[TIPO CONTRIBUYENTE].[All TIPO CONTRIBUYENTEs]",
+                  "name": "All TIPO CONTRIBUYENTEs",
+                  "caption": "All TIPO CONTRIBUYENTEs",
+                  "dimensionUniqueName": "[TIPO CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[TIPO CONTRIBUYENTE].[(All)]",
+                  "hierarchyUniqueName": "[TIPO CONTRIBUYENTE]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[UBICACION GEOGRAFICA]",
+          "name": "UBICACION GEOGRAFICA",
+          "caption": "UBICACION GEOGRAFICA",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[UBICACION GEOGRAFICA]",
+              "name": "UBICACION GEOGRAFICA",
+              "caption": "UBICACION GEOGRAFICA",
+              "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+              "levels": [
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA].[PROVINCIA]",
+                  "name": "PROVINCIA",
+                  "caption": "PROVINCIA",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA].[CANTON]",
+                  "name": "CANTON",
+                  "caption": "CANTON",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA]",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[UBICACION GEOGRAFICA].[All UBICACION GEOGRAFICAs]",
+                  "name": "All UBICACION GEOGRAFICAs",
+                  "caption": "All UBICACION GEOGRAFICAs",
+                  "dimensionUniqueName": "[UBICACION GEOGRAFICA]",
+                  "description": null,
+                  "levelUniqueName": "[UBICACION GEOGRAFICA].[(All)]",
+                  "hierarchyUniqueName": "[UBICACION GEOGRAFICA]"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "uniqueName": "[Measures].[VENTAS LOCALES GRAVADAS (411)]",
+          "name": "VENTAS LOCALES GRAVADAS (411)",
+          "caption": "VENTAS LOCALES GRAVADAS (411)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VENTAS ACTIVOS FIJOS GRAVADOS (412)]",
+          "name": "VENTAS ACTIVOS FIJOS GRAVADOS (412)",
+          "caption": "VENTAS ACTIVOS FIJOS GRAVADOS (412)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VENTAS LOCALES 0% (413)]",
+          "name": "VENTAS LOCALES 0% (413)",
+          "caption": "VENTAS LOCALES 0% (413)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VENTAS 0% DE ACTIVOS FIJOS (414)]",
+          "name": "VENTAS 0% DE ACTIVOS FIJOS (414)",
+          "caption": "VENTAS 0% DE ACTIVOS FIJOS (414)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VENTAS 0% CON CRED TRIB (415)]",
+          "name": "VENTAS 0% CON CRED TRIB (415)",
+          "caption": "VENTAS 0% CON CRED TRIB (415)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VENTAS 0% DE AF CON CRED TRIB (416)]",
+          "name": "VENTAS 0% DE AF CON CRED TRIB (416)",
+          "caption": "VENTAS 0% DE AF CON CRED TRIB (416)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[EXPORTACIONES DE BIENES (417)]",
+          "name": "EXPORTACIONES DE BIENES (417)",
+          "caption": "EXPORTACIONES DE BIENES (417)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[EXPORTACIONES DE SERVICIOS (418)]",
+          "name": "EXPORTACIONES DE SERVICIOS (418)",
+          "caption": "EXPORTACIONES DE SERVICIOS (418)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[ADQUISICIONES Y PAGOS GRAVADOS (511)]",
+          "name": "ADQUISICIONES Y PAGOS GRAVADOS (511)",
+          "caption": "ADQUISICIONES Y PAGOS GRAVADOS (511)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[ADQUISICIONES LOCALES DE ACT FIJOS GRAVADOS (512)]",
+          "name": "ADQUISICIONES LOCALES DE ACT FIJOS GRAVADOS (512)",
+          "caption": "ADQUISICIONES LOCALES DE ACT FIJOS GRAVADOS (512)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[OTRAS ADQUISICIONES GRAVADAS (513)]",
+          "name": "OTRAS ADQUISICIONES GRAVADAS (513)",
+          "caption": "OTRAS ADQUISICIONES GRAVADAS (513)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[IMPORTACIONES DE BIENES GRAVADOS (514)]",
+          "name": "IMPORTACIONES DE BIENES GRAVADOS (514)",
+          "caption": "IMPORTACIONES DE BIENES GRAVADOS (514)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[IMPORTACIONES DE ACTIVOS FIJOS GRAVADOS (515)]",
+          "name": "IMPORTACIONES DE ACTIVOS FIJOS GRAVADOS (515)",
+          "caption": "IMPORTACIONES DE ACTIVOS FIJOS GRAVADOS (515)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[IMPORTACIONES DE BIENES 0% (516)]",
+          "name": "IMPORTACIONES DE BIENES 0% (516)",
+          "caption": "IMPORTACIONES DE BIENES 0% (516)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[ADQUISICIONES 0% (517)]",
+          "name": "ADQUISICIONES 0% (517)",
+          "caption": "ADQUISICIONES 0% (517)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[ADQUISICIONES A CONTRIB RISE (518)]",
+          "name": "ADQUISICIONES A CONTRIB RISE (518)",
+          "caption": "ADQUISICIONES A CONTRIB RISE (518)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[IMPUESTO CAUSADO (601)]",
+          "name": "IMPUESTO CAUSADO (601)",
+          "caption": "IMPUESTO CAUSADO (601)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[IMP A PAGAR POR PERCEPCION (699)]",
+          "name": "IMP A PAGAR POR PERCEPCION (699)",
+          "caption": "IMP A PAGAR POR PERCEPCION (699)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[IMP A PAGAR POR RETENCION (799)]",
+          "name": "IMP A PAGAR POR RETENCION (799)",
+          "caption": "IMP A PAGAR POR RETENCION (799)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[TOTAL COMPRAS LOCALES E IMPORTAC (519)]",
+          "name": "TOTAL COMPRAS LOCALES E IMPORTAC (519)",
+          "caption": "TOTAL COMPRAS LOCALES E IMPORTAC (519)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[TOTAL VENTAS Y EXPORTACIONES (419)]",
+          "name": "TOTAL VENTAS Y EXPORTACIONES (419)",
+          "caption": "TOTAL VENTAS Y EXPORTACIONES (419)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VENTAS LOCALES TARIFA VARIABLE (420)]",
+          "name": "VENTAS LOCALES TARIFA VARIABLE (420)",
+          "caption": "VENTAS LOCALES TARIFA VARIABLE (420)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VENTAS LOCALES 5% (435)]",
+          "name": "VENTAS LOCALES 5% (435)",
+          "caption": "VENTAS LOCALES 5% (435)",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        }
+      ]
+    },
+    {
+      "connection": "recaudacion",
+      "catalog": "Recaudacion",
+      "schema": "Recaudacion",
+      "cube": "Boletin",
+      "cubeUniqueName": "[recaudacion].[Recaudacion].[Recaudacion].[Boletin]",
+      "dimensions": [
+        {
+          "uniqueName": "[ACTIVIDAD_ECONOMICA]",
+          "name": "ACTIVIDAD_ECONOMICA",
+          "caption": "ACTIVIDAD ECONÓMICA",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[ACTIVIDAD_ECONOMICA]",
+              "name": "ACTIVIDAD_ECONOMICA.ACTIVIDAD_ECONOMICA",
+              "caption": "ACTIVIDAD_ECONOMICA",
+              "dimensionUniqueName": "[ACTIVIDAD_ECONOMICA]",
+              "levels": [
+                {
+                  "uniqueName": "[ACTIVIDAD_ECONOMICA].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[ACTIVIDAD_ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD_ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ACTIVIDAD_ECONOMICA].[CODIGO_OPERA_FAMILIA]",
+                  "name": "CODIGO_OPERA_FAMILIA",
+                  "caption": "SECCIÓN",
+                  "hierarchyUniqueName": "[ACTIVIDAD_ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD_ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[ACTIVIDAD_ECONOMICA].[CODIGO_OPERA_ACTIVIDAD_ECO]",
+                  "name": "CODIGO_OPERA_ACTIVIDAD_ECO",
+                  "caption": "ACTIVIDAD ECONÓMICA",
+                  "hierarchyUniqueName": "[ACTIVIDAD_ECONOMICA]",
+                  "dimensionUniqueName": "[ACTIVIDAD_ECONOMICA]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[ACTIVIDAD_ECONOMICA].[All ACTIVIDAD_ECONOMICAs]",
+                  "name": "All ACTIVIDAD_ECONOMICAs",
+                  "caption": "All ACTIVIDAD_ECONOMICAs",
+                  "dimensionUniqueName": "[ACTIVIDAD_ECONOMICA]",
+                  "description": null,
+                  "levelUniqueName": "[ACTIVIDAD_ECONOMICA].[(All)]",
+                  "hierarchyUniqueName": "[ACTIVIDAD_ECONOMICA]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[CLASE_CONTRIBUYENTE]",
+          "name": "CLASE_CONTRIBUYENTE",
+          "caption": "CLASE CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTE]",
+              "name": "CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTE",
+              "caption": "CLASES_CONTRIBUYENTE",
+              "dimensionUniqueName": "[CLASE_CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTE].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[CLASE_CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTE].[CLASE_CONTRIBUYENTE]",
+                  "name": "CLASE_CONTRIBUYENTE",
+                  "caption": "CLASE CONTRIBUYENTE",
+                  "hierarchyUniqueName": "[CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[CLASE_CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTE].[All CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTEs]",
+                  "name": "All CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTEs",
+                  "caption": "All CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTEs",
+                  "dimensionUniqueName": "[CLASE_CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTE].[(All)]",
+                  "hierarchyUniqueName": "[CLASE_CONTRIBUYENTE.CLASES_CONTRIBUYENTE]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[FECHA_FISCAL]",
+          "name": "FECHA_FISCAL",
+          "caption": "FECHA FISCAL",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[FECHA_FISCAL]",
+              "name": "FECHA_FISCAL.FECHA_FISCAL",
+              "caption": "FECHA_FISCAL",
+              "dimensionUniqueName": "[FECHA_FISCAL]",
+              "levels": [
+                {
+                  "uniqueName": "[FECHA_FISCAL].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[FECHA_FISCAL]",
+                  "dimensionUniqueName": "[FECHA_FISCAL]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[FECHA_FISCAL].[ANIO_FISCAL]",
+                  "name": "ANIO_FISCAL",
+                  "caption": "AÑO FISCAL",
+                  "hierarchyUniqueName": "[FECHA_FISCAL]",
+                  "dimensionUniqueName": "[FECHA_FISCAL]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[FECHA_FISCAL].[MES_FISCAL]",
+                  "name": "MES_FISCAL",
+                  "caption": "MES FISCAL",
+                  "hierarchyUniqueName": "[FECHA_FISCAL]",
+                  "dimensionUniqueName": "[FECHA_FISCAL]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[FECHA_FISCAL].[All FECHA_FISCALs]",
+                  "name": "All FECHA_FISCALs",
+                  "caption": "All FECHA_FISCALs",
+                  "dimensionUniqueName": "[FECHA_FISCAL]",
+                  "description": null,
+                  "levelUniqueName": "[FECHA_FISCAL].[(All)]",
+                  "hierarchyUniqueName": "[FECHA_FISCAL]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[FECHA_RECAUDACION]",
+          "name": "FECHA_RECAUDACION",
+          "caption": "FECHA RECAUDACIÓN",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[FECHA_RECAUDACION]",
+              "name": "FECHA_RECAUDACION.FECHA_RECAUDACION",
+              "caption": "FECHA_RECAUDACION",
+              "dimensionUniqueName": "[FECHA_RECAUDACION]",
+              "levels": [
+                {
+                  "uniqueName": "[FECHA_RECAUDACION].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[FECHA_RECAUDACION]",
+                  "dimensionUniqueName": "[FECHA_RECAUDACION]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[FECHA_RECAUDACION].[ANIO_RECAUDACION]",
+                  "name": "ANIO_RECAUDACION",
+                  "caption": "AÑO RECAUDACIÓN",
+                  "hierarchyUniqueName": "[FECHA_RECAUDACION]",
+                  "dimensionUniqueName": "[FECHA_RECAUDACION]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[FECHA_RECAUDACION].[MES_RECAUDACION]",
+                  "name": "MES_RECAUDACION",
+                  "caption": "MES RECAUDACIÓN",
+                  "hierarchyUniqueName": "[FECHA_RECAUDACION]",
+                  "dimensionUniqueName": "[FECHA_RECAUDACION]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[FECHA_RECAUDACION].[All FECHA_RECAUDACIONs]",
+                  "name": "All FECHA_RECAUDACIONs",
+                  "caption": "All FECHA_RECAUDACIONs",
+                  "dimensionUniqueName": "[FECHA_RECAUDACION]",
+                  "description": null,
+                  "levelUniqueName": "[FECHA_RECAUDACION].[(All)]",
+                  "hierarchyUniqueName": "[FECHA_RECAUDACION]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[GRAN_CONTRIBUYENTE]",
+          "name": "GRAN_CONTRIBUYENTE",
+          "caption": "GRAN CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[GRAN_CONTRIBUYENTE]",
+              "name": "GRAN_CONTRIBUYENTE.GRAN_CONTRIBUYENTE",
+              "caption": "GRAN_CONTRIBUYENTE",
+              "dimensionUniqueName": "[GRAN_CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[GRAN_CONTRIBUYENTE].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[GRAN_CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[GRAN_CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[GRAN_CONTRIBUYENTE].[GRAN_CONTRIBUYENTE]",
+                  "name": "GRAN_CONTRIBUYENTE",
+                  "caption": "GRAN CONTRIBUYENTE",
+                  "hierarchyUniqueName": "[GRAN_CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[GRAN_CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[GRAN_CONTRIBUYENTE].[All GRAN_CONTRIBUYENTEs]",
+                  "name": "All GRAN_CONTRIBUYENTEs",
+                  "caption": "All GRAN_CONTRIBUYENTEs",
+                  "dimensionUniqueName": "[GRAN_CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[GRAN_CONTRIBUYENTE].[(All)]",
+                  "hierarchyUniqueName": "[GRAN_CONTRIBUYENTE]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[IMPUESTO]",
+          "name": "IMPUESTO",
+          "caption": "IMPUESTOS",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[IMPUESTO.IMPUESTOS]",
+              "name": "IMPUESTO.IMPUESTOS",
+              "caption": "IMPUESTOS",
+              "dimensionUniqueName": "[IMPUESTO]",
+              "levels": [
+                {
+                  "uniqueName": "[IMPUESTO.IMPUESTOS].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[IMPUESTO.IMPUESTOS]",
+                  "dimensionUniqueName": "[IMPUESTO]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[IMPUESTO.IMPUESTOS].[GRUPO]",
+                  "name": "GRUPO",
+                  "caption": "GRUPO",
+                  "hierarchyUniqueName": "[IMPUESTO.IMPUESTOS]",
+                  "dimensionUniqueName": "[IMPUESTO]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[IMPUESTO.IMPUESTOS].[SUBGRUPO]",
+                  "name": "SUBGRUPO",
+                  "caption": "SUBGRUPO",
+                  "hierarchyUniqueName": "[IMPUESTO.IMPUESTOS]",
+                  "dimensionUniqueName": "[IMPUESTO]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[IMPUESTO.IMPUESTOS].[IMPUESTO]",
+                  "name": "IMPUESTO",
+                  "caption": "IMPUESTO",
+                  "hierarchyUniqueName": "[IMPUESTO.IMPUESTOS]",
+                  "dimensionUniqueName": "[IMPUESTO]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[IMPUESTO.IMPUESTOS].[All IMPUESTO.IMPUESTOSs]",
+                  "name": "All IMPUESTO.IMPUESTOSs",
+                  "caption": "All IMPUESTO.IMPUESTOSs",
+                  "dimensionUniqueName": "[IMPUESTO]",
+                  "description": null,
+                  "levelUniqueName": "[IMPUESTO.IMPUESTOS].[(All)]",
+                  "hierarchyUniqueName": "[IMPUESTO.IMPUESTOS]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[TIPO_CONTRIBUYENTE]",
+          "name": "TIPO_CONTRIBUYENTE",
+          "caption": "TIPO CONTRIBUYENTE",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[TIPO_CONTRIBUYENTE]",
+              "name": "TIPO_CONTRIBUYENTE.TIPO_CONTRIBUYENTE",
+              "caption": "TIPO_CONTRIBUYENTE",
+              "dimensionUniqueName": "[TIPO_CONTRIBUYENTE]",
+              "levels": [
+                {
+                  "uniqueName": "[TIPO_CONTRIBUYENTE].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[TIPO_CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[TIPO_CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[TIPO_CONTRIBUYENTE].[TIPO_CONTRIBUYENTE]",
+                  "name": "TIPO_CONTRIBUYENTE",
+                  "caption": "TIPO CONTRIBUYENTE",
+                  "hierarchyUniqueName": "[TIPO_CONTRIBUYENTE]",
+                  "dimensionUniqueName": "[TIPO_CONTRIBUYENTE]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[TIPO_CONTRIBUYENTE].[All TIPO_CONTRIBUYENTEs]",
+                  "name": "All TIPO_CONTRIBUYENTEs",
+                  "caption": "All TIPO_CONTRIBUYENTEs",
+                  "dimensionUniqueName": "[TIPO_CONTRIBUYENTE]",
+                  "description": null,
+                  "levelUniqueName": "[TIPO_CONTRIBUYENTE].[(All)]",
+                  "hierarchyUniqueName": "[TIPO_CONTRIBUYENTE]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uniqueName": "[UBICACION_GEOGRAFICA]",
+          "name": "UBICACION_GEOGRAFICA",
+          "caption": "UBICACIÓN GEOGRÁFICA",
+          "description": null,
+          "visible": true,
+          "hierarchies": [
+            {
+              "uniqueName": "[UBICACION_GEOGRAFICA]",
+              "name": "UBICACION_GEOGRAFICA.UBICACION_GEOGRAFICA",
+              "caption": "UBICACION_GEOGRAFICA",
+              "dimensionUniqueName": "[UBICACION_GEOGRAFICA]",
+              "levels": [
+                {
+                  "uniqueName": "[UBICACION_GEOGRAFICA].[(All)]",
+                  "name": "(All)",
+                  "caption": "(All)",
+                  "hierarchyUniqueName": "[UBICACION_GEOGRAFICA]",
+                  "dimensionUniqueName": "[UBICACION_GEOGRAFICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[UBICACION_GEOGRAFICA].[PROVINCIA]",
+                  "name": "PROVINCIA",
+                  "caption": "PROVINCIA",
+                  "hierarchyUniqueName": "[UBICACION_GEOGRAFICA]",
+                  "dimensionUniqueName": "[UBICACION_GEOGRAFICA]",
+                  "visible": true,
+                  "description": null
+                },
+                {
+                  "uniqueName": "[UBICACION_GEOGRAFICA].[CANTON]",
+                  "name": "CANTON",
+                  "caption": "CANTÓN",
+                  "hierarchyUniqueName": "[UBICACION_GEOGRAFICA]",
+                  "dimensionUniqueName": "[UBICACION_GEOGRAFICA]",
+                  "visible": true,
+                  "description": null
+                }
+              ],
+              "description": null,
+              "visible": true,
+              "rootMembers": [
+                {
+                  "uniqueName": "[UBICACION_GEOGRAFICA].[All UBICACION_GEOGRAFICAs]",
+                  "name": "All UBICACION_GEOGRAFICAs",
+                  "caption": "All UBICACION_GEOGRAFICAs",
+                  "dimensionUniqueName": "[UBICACION_GEOGRAFICA]",
+                  "description": null,
+                  "levelUniqueName": "[UBICACION_GEOGRAFICA].[(All)]",
+                  "hierarchyUniqueName": "[UBICACION_GEOGRAFICA]"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "uniqueName": "[Measures].[VALOR_COMPENSACIONES]",
+          "name": "VALOR_COMPENSACIONES",
+          "caption": "VALOR COMPENSACIONES",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VALOR_EFECTIVO]",
+          "name": "VALOR_EFECTIVO",
+          "caption": "VALOR EFECTIVO",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VALOR_NOTAS_CREDITO]",
+          "name": "VALOR_NOTAS_CREDITO",
+          "caption": "VALOR NOTAS CRÉDITO",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VALOR_RECAUDADO]",
+          "name": "VALOR_RECAUDADO",
+          "caption": "VALOR RECAUDADO",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VALOR_SENAE]",
+          "name": "VALOR_SENAE",
+          "caption": "VALOR SENAE",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        },
+        {
+          "uniqueName": "[Measures].[VALOR_TBC]",
+          "name": "VALOR_TBC",
+          "caption": "VALOR TBC",
+          "dimensionUniqueName": "[Measures]",
+          "description": null,
+          "levelUniqueName": "[Measures].[MeasuresLevel]",
+          "hierarchyUniqueName": "[Measures]",
+          "calculated": false
+        }
+      ]
+    }
+  ]
+}

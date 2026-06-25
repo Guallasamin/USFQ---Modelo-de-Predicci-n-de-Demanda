@@ -1,0 +1,1751 @@
+anio,provincia,indicador,valor_pct
+2018,AZUAY,Sector informal,45.1
+2018,AZUAY,Tasa de desempleo,3.5
+2018,AZUAY,Tasa de empleo adecuado,43.2
+2018,AZUAY,Tasa de empleo bruto,68.0
+2018,AZUAY,Tasa de empleo global,96.5
+2018,AZUAY,Tasa de empleo no remunerado,11.6
+2018,AZUAY,Tasa de otro empleo no pleno,27.9
+2018,AZUAY,Tasa de participación bruta,51.2
+2018,AZUAY,Tasa de participación global,70.5
+2018,AZUAY,Tasa de subempleo,13.8
+2018,BOLIVAR,Sector informal,71.7
+2018,BOLIVAR,Tasa de desempleo,1.4
+2018,BOLIVAR,Tasa de empleo adecuado,23.0
+2018,BOLIVAR,Tasa de empleo bruto,73.5
+2018,BOLIVAR,Tasa de empleo global,98.6
+2018,BOLIVAR,Tasa de empleo no remunerado,27.1
+2018,BOLIVAR,Tasa de otro empleo no pleno,31.2
+2018,BOLIVAR,Tasa de participación bruta,52.0
+2018,BOLIVAR,Tasa de participación global,74.6
+2018,BOLIVAR,Tasa de subempleo,17.0
+2018,CARCHI,Sector informal,42.0
+2018,CARCHI,Tasa de desempleo,3.4
+2018,CARCHI,Tasa de empleo adecuado,34.3
+2018,CARCHI,Tasa de empleo bruto,60.4
+2018,CARCHI,Tasa de empleo global,96.6
+2018,CARCHI,Tasa de empleo no remunerado,10.3
+2018,CARCHI,Tasa de otro empleo no pleno,37.1
+2018,CARCHI,Tasa de participación bruta,45.9
+2018,CARCHI,Tasa de participación global,62.5
+2018,CARCHI,Tasa de subempleo,14.9
+2018,CAÑAR,Sector informal,57.7
+2018,CAÑAR,Tasa de desempleo,3.9
+2018,CAÑAR,Tasa de empleo adecuado,29.9
+2018,CAÑAR,Tasa de empleo bruto,68.7
+2018,CAÑAR,Tasa de empleo global,96.1
+2018,CAÑAR,Tasa de empleo no remunerado,17.3
+2018,CAÑAR,Tasa de otro empleo no pleno,33.6
+2018,CAÑAR,Tasa de participación bruta,52.1
+2018,CAÑAR,Tasa de participación global,71.5
+2018,CAÑAR,Tasa de subempleo,15.3
+2018,CHIMBORAZO,Sector informal,69.1
+2018,CHIMBORAZO,Tasa de desempleo,1.8
+2018,CHIMBORAZO,Tasa de empleo adecuado,20.3
+2018,CHIMBORAZO,Tasa de empleo bruto,79.0
+2018,CHIMBORAZO,Tasa de empleo global,98.2
+2018,CHIMBORAZO,Tasa de empleo no remunerado,30.3
+2018,CHIMBORAZO,Tasa de otro empleo no pleno,31.7
+2018,CHIMBORAZO,Tasa de participación bruta,55.9
+2018,CHIMBORAZO,Tasa de participación global,80.4
+2018,CHIMBORAZO,Tasa de subempleo,15.7
+2018,COTOPAXI,Sector informal,58.2
+2018,COTOPAXI,Tasa de desempleo,1.9
+2018,COTOPAXI,Tasa de empleo adecuado,28.3
+2018,COTOPAXI,Tasa de empleo bruto,80.7
+2018,COTOPAXI,Tasa de empleo global,98.1
+2018,COTOPAXI,Tasa de empleo no remunerado,23.8
+2018,COTOPAXI,Tasa de otro empleo no pleno,31.1
+2018,COTOPAXI,Tasa de participación bruta,58.8
+2018,COTOPAXI,Tasa de participación global,82.2
+2018,COTOPAXI,Tasa de subempleo,14.5
+2018,EL ORO,Sector informal,36.5
+2018,EL ORO,Tasa de desempleo,4.9
+2018,EL ORO,Tasa de empleo adecuado,45.8
+2018,EL ORO,Tasa de empleo bruto,61.9
+2018,EL ORO,Tasa de empleo global,95.1
+2018,EL ORO,Tasa de empleo no remunerado,6.2
+2018,EL ORO,Tasa de otro empleo no pleno,25.6
+2018,EL ORO,Tasa de participación bruta,46.7
+2018,EL ORO,Tasa de participación global,65.0
+2018,EL ORO,Tasa de subempleo,17.5
+2018,ESMERALDAS,Sector informal,50.1
+2018,ESMERALDAS,Tasa de desempleo,7.6
+2018,ESMERALDAS,Tasa de empleo adecuado,30.1
+2018,ESMERALDAS,Tasa de empleo bruto,56.5
+2018,ESMERALDAS,Tasa de empleo global,92.4
+2018,ESMERALDAS,Tasa de empleo no remunerado,9.5
+2018,ESMERALDAS,Tasa de otro empleo no pleno,35.2
+2018,ESMERALDAS,Tasa de participación bruta,39.9
+2018,ESMERALDAS,Tasa de participación global,61.2
+2018,ESMERALDAS,Tasa de subempleo,17.2
+2018,GALAPAGOS,Sector informal,16.1
+2018,GALAPAGOS,Tasa de desempleo,1.3
+2018,GALAPAGOS,Tasa de empleo adecuado,67.2
+2018,GALAPAGOS,Tasa de empleo bruto,76.9
+2018,GALAPAGOS,Tasa de empleo global,98.7
+2018,GALAPAGOS,Tasa de empleo no remunerado,5.7
+2018,GALAPAGOS,Tasa de otro empleo no pleno,16.7
+2018,GALAPAGOS,Tasa de participación bruta,55.6
+2018,GALAPAGOS,Tasa de participación global,77.9
+2018,GALAPAGOS,Tasa de subempleo,8.5
+2018,GUAYAS,Sector informal,45.3
+2018,GUAYAS,Tasa de desempleo,3.4
+2018,GUAYAS,Tasa de empleo adecuado,45.7
+2018,GUAYAS,Tasa de empleo bruto,62.4
+2018,GUAYAS,Tasa de empleo global,96.6
+2018,GUAYAS,Tasa de empleo no remunerado,5.3
+2018,GUAYAS,Tasa de otro empleo no pleno,22.6
+2018,GUAYAS,Tasa de participación bruta,46.0
+2018,GUAYAS,Tasa de participación global,64.6
+2018,GUAYAS,Tasa de subempleo,22.1
+2018,IMBABURA,Sector informal,47.8
+2018,IMBABURA,Tasa de desempleo,4.1
+2018,IMBABURA,Tasa de empleo adecuado,34.2
+2018,IMBABURA,Tasa de empleo bruto,63.0
+2018,IMBABURA,Tasa de empleo global,95.9
+2018,IMBABURA,Tasa de empleo no remunerado,12.4
+2018,IMBABURA,Tasa de otro empleo no pleno,34.2
+2018,IMBABURA,Tasa de participación bruta,46.5
+2018,IMBABURA,Tasa de participación global,65.8
+2018,IMBABURA,Tasa de subempleo,14.9
+2018,LOJA,Sector informal,61.3
+2018,LOJA,Tasa de desempleo,3.4
+2018,LOJA,Tasa de empleo adecuado,28.1
+2018,LOJA,Tasa de empleo bruto,69.0
+2018,LOJA,Tasa de empleo global,96.6
+2018,LOJA,Tasa de empleo no remunerado,19.5
+2018,LOJA,Tasa de otro empleo no pleno,34.0
+2018,LOJA,Tasa de participación bruta,51.4
+2018,LOJA,Tasa de participación global,71.4
+2018,LOJA,Tasa de subempleo,15.0
+2018,LOS RIOS,Sector informal,50.1
+2018,LOS RIOS,Tasa de desempleo,3.1
+2018,LOS RIOS,Tasa de empleo adecuado,31.7
+2018,LOS RIOS,Tasa de empleo bruto,63.1
+2018,LOS RIOS,Tasa de empleo global,96.9
+2018,LOS RIOS,Tasa de empleo no remunerado,8.1
+2018,LOS RIOS,Tasa de otro empleo no pleno,30.8
+2018,LOS RIOS,Tasa de participación bruta,46.3
+2018,LOS RIOS,Tasa de participación global,65.1
+2018,LOS RIOS,Tasa de subempleo,26.1
+2018,MANABI,Sector informal,58.3
+2018,MANABI,Tasa de desempleo,2.0
+2018,MANABI,Tasa de empleo adecuado,33.1
+2018,MANABI,Tasa de empleo bruto,62.4
+2018,MANABI,Tasa de empleo global,98.0
+2018,MANABI,Tasa de empleo no remunerado,10.4
+2018,MANABI,Tasa de otro empleo no pleno,29.9
+2018,MANABI,Tasa de participación bruta,45.6
+2018,MANABI,Tasa de participación global,63.6
+2018,MANABI,Tasa de subempleo,24.4
+2018,MORONA SANTIAGO,Sector informal,76.8
+2018,MORONA SANTIAGO,Tasa de desempleo,1.1
+2018,MORONA SANTIAGO,Tasa de empleo adecuado,19.1
+2018,MORONA SANTIAGO,Tasa de empleo bruto,82.7
+2018,MORONA SANTIAGO,Tasa de empleo global,98.9
+2018,MORONA SANTIAGO,Tasa de empleo no remunerado,35.1
+2018,MORONA SANTIAGO,Tasa de otro empleo no pleno,33.9
+2018,MORONA SANTIAGO,Tasa de participación bruta,45.7
+2018,MORONA SANTIAGO,Tasa de participación global,83.6
+2018,MORONA SANTIAGO,Tasa de subempleo,10.8
+2018,NACIONAL,Sector informal,46.8
+2018,NACIONAL,Tasa de desempleo,3.9
+2018,NACIONAL,Tasa de empleo adecuado,40.2
+2018,NACIONAL,Tasa de empleo bruto,64.3
+2018,NACIONAL,Tasa de empleo global,96.1
+2018,NACIONAL,Tasa de empleo no remunerado,10.9
+2018,NACIONAL,Tasa de otro empleo no pleno,26.8
+2018,NACIONAL,Tasa de participación bruta,47.6
+2018,NACIONAL,Tasa de participación global,66.9
+2018,NACIONAL,Tasa de subempleo,17.8
+2018,NAPO,Sector informal,68.0
+2018,NAPO,Tasa de desempleo,2.8
+2018,NAPO,Tasa de empleo adecuado,20.1
+2018,NAPO,Tasa de empleo bruto,80.6
+2018,NAPO,Tasa de empleo global,97.2
+2018,NAPO,Tasa de empleo no remunerado,27.2
+2018,NAPO,Tasa de otro empleo no pleno,23.9
+2018,NAPO,Tasa de participación bruta,50.5
+2018,NAPO,Tasa de participación global,82.9
+2018,NAPO,Tasa de subempleo,26.0
+2018,ORELLANA,Sector informal,67.6
+2018,ORELLANA,Tasa de desempleo,2.3
+2018,ORELLANA,Tasa de empleo adecuado,21.4
+2018,ORELLANA,Tasa de empleo bruto,82.0
+2018,ORELLANA,Tasa de empleo global,97.7
+2018,ORELLANA,Tasa de empleo no remunerado,33.5
+2018,ORELLANA,Tasa de otro empleo no pleno,25.9
+2018,ORELLANA,Tasa de participación bruta,47.5
+2018,ORELLANA,Tasa de participación global,83.9
+2018,ORELLANA,Tasa de subempleo,17.0
+2018,PASTAZA,Sector informal,62.9
+2018,PASTAZA,Tasa de desempleo,2.1
+2018,PASTAZA,Tasa de empleo adecuado,27.2
+2018,PASTAZA,Tasa de empleo bruto,79.6
+2018,PASTAZA,Tasa de empleo global,97.9
+2018,PASTAZA,Tasa de empleo no remunerado,28.3
+2018,PASTAZA,Tasa de otro empleo no pleno,27.4
+2018,PASTAZA,Tasa de participación bruta,47.3
+2018,PASTAZA,Tasa de participación global,81.3
+2018,PASTAZA,Tasa de subempleo,15.0
+2018,PICHINCHA,Sector informal,24.0
+2018,PICHINCHA,Tasa de desempleo,7.3
+2018,PICHINCHA,Tasa de empleo adecuado,57.8
+2018,PICHINCHA,Tasa de empleo bruto,58.1
+2018,PICHINCHA,Tasa de empleo global,92.7
+2018,PICHINCHA,Tasa de empleo no remunerado,4.2
+2018,PICHINCHA,Tasa de otro empleo no pleno,19.7
+2018,PICHINCHA,Tasa de participación bruta,47.0
+2018,PICHINCHA,Tasa de participación global,62.7
+2018,PICHINCHA,Tasa de subempleo,10.2
+2018,SANTA ELENA,Sector informal,52.0
+2018,SANTA ELENA,Tasa de desempleo,3.1
+2018,SANTA ELENA,Tasa de empleo adecuado,35.0
+2018,SANTA ELENA,Tasa de empleo bruto,58.6
+2018,SANTA ELENA,Tasa de empleo global,96.9
+2018,SANTA ELENA,Tasa de empleo no remunerado,6.2
+2018,SANTA ELENA,Tasa de otro empleo no pleno,29.0
+2018,SANTA ELENA,Tasa de participación bruta,41.0
+2018,SANTA ELENA,Tasa de participación global,60.5
+2018,SANTA ELENA,Tasa de subempleo,26.5
+2018,SANTO DOMINGO DE LOS TSACHILAS,Sector informal,45.8
+2018,SANTO DOMINGO DE LOS TSACHILAS,Tasa de desempleo,2.8
+2018,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo adecuado,38.8
+2018,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo bruto,64.5
+2018,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo global,97.2
+2018,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo no remunerado,8.6
+2018,SANTO DOMINGO DE LOS TSACHILAS,Tasa de otro empleo no pleno,28.7
+2018,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación bruta,45.5
+2018,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación global,66.3
+2018,SANTO DOMINGO DE LOS TSACHILAS,Tasa de subempleo,20.6
+2018,SUCUMBIOS,Sector informal,56.1
+2018,SUCUMBIOS,Tasa de desempleo,4.2
+2018,SUCUMBIOS,Tasa de empleo adecuado,31.5
+2018,SUCUMBIOS,Tasa de empleo bruto,62.7
+2018,SUCUMBIOS,Tasa de empleo global,95.8
+2018,SUCUMBIOS,Tasa de empleo no remunerado,16.9
+2018,SUCUMBIOS,Tasa de otro empleo no pleno,34.7
+2018,SUCUMBIOS,Tasa de participación bruta,41.5
+2018,SUCUMBIOS,Tasa de participación global,65.4
+2018,SUCUMBIOS,Tasa de subempleo,12.6
+2018,TUNGURAHUA,Sector informal,49.6
+2018,TUNGURAHUA,Tasa de desempleo,2.3
+2018,TUNGURAHUA,Tasa de empleo adecuado,33.5
+2018,TUNGURAHUA,Tasa de empleo bruto,75.0
+2018,TUNGURAHUA,Tasa de empleo global,97.7
+2018,TUNGURAHUA,Tasa de empleo no remunerado,17.7
+2018,TUNGURAHUA,Tasa de otro empleo no pleno,30.9
+2018,TUNGURAHUA,Tasa de participación bruta,57.6
+2018,TUNGURAHUA,Tasa de participación global,76.8
+2018,TUNGURAHUA,Tasa de subempleo,15.4
+2018,ZAMORA CHINCHIPE,Sector informal,65.1
+2018,ZAMORA CHINCHIPE,Tasa de desempleo,2.8
+2018,ZAMORA CHINCHIPE,Tasa de empleo adecuado,28.2
+2018,ZAMORA CHINCHIPE,Tasa de empleo bruto,73.5
+2018,ZAMORA CHINCHIPE,Tasa de empleo global,97.2
+2018,ZAMORA CHINCHIPE,Tasa de empleo no remunerado,20.9
+2018,ZAMORA CHINCHIPE,Tasa de otro empleo no pleno,30.6
+2018,ZAMORA CHINCHIPE,Tasa de participación bruta,47.5
+2018,ZAMORA CHINCHIPE,Tasa de participación global,75.6
+2018,ZAMORA CHINCHIPE,Tasa de subempleo,17.5
+2019,AZUAY,Sector informal,45.4
+2019,AZUAY,Tasa de desempleo,3.4
+2019,AZUAY,Tasa de empleo adecuado,44.2
+2019,AZUAY,Tasa de empleo bruto,67.8
+2019,AZUAY,Tasa de empleo global,96.6
+2019,AZUAY,Tasa de empleo no remunerado,12.8
+2019,AZUAY,Tasa de otro empleo no pleno,28.5
+2019,AZUAY,Tasa de participación bruta,51.0
+2019,AZUAY,Tasa de participación global,70.2
+2019,AZUAY,Tasa de subempleo,11.0
+2019,BOLIVAR,Sector informal,74.6
+2019,BOLIVAR,Tasa de desempleo,1.4
+2019,BOLIVAR,Tasa de empleo adecuado,20.9
+2019,BOLIVAR,Tasa de empleo bruto,72.0
+2019,BOLIVAR,Tasa de empleo global,98.6
+2019,BOLIVAR,Tasa de empleo no remunerado,26.9
+2019,BOLIVAR,Tasa de otro empleo no pleno,33.8
+2019,BOLIVAR,Tasa de participación bruta,51.9
+2019,BOLIVAR,Tasa de participación global,73.0
+2019,BOLIVAR,Tasa de subempleo,16.8
+2019,CARCHI,Sector informal,45.9
+2019,CARCHI,Tasa de desempleo,4.9
+2019,CARCHI,Tasa de empleo adecuado,28.7
+2019,CARCHI,Tasa de empleo bruto,65.5
+2019,CARCHI,Tasa de empleo global,95.1
+2019,CARCHI,Tasa de empleo no remunerado,12.5
+2019,CARCHI,Tasa de otro empleo no pleno,34.3
+2019,CARCHI,Tasa de participación bruta,50.5
+2019,CARCHI,Tasa de participación global,68.8
+2019,CARCHI,Tasa de subempleo,19.5
+2019,CAÑAR,Sector informal,53.2
+2019,CAÑAR,Tasa de desempleo,3.9
+2019,CAÑAR,Tasa de empleo adecuado,30.9
+2019,CAÑAR,Tasa de empleo bruto,69.0
+2019,CAÑAR,Tasa de empleo global,96.1
+2019,CAÑAR,Tasa de empleo no remunerado,18.7
+2019,CAÑAR,Tasa de otro empleo no pleno,30.8
+2019,CAÑAR,Tasa de participación bruta,51.9
+2019,CAÑAR,Tasa de participación global,71.8
+2019,CAÑAR,Tasa de subempleo,15.7
+2019,CHIMBORAZO,Sector informal,71.6
+2019,CHIMBORAZO,Tasa de desempleo,1.3
+2019,CHIMBORAZO,Tasa de empleo adecuado,19.3
+2019,CHIMBORAZO,Tasa de empleo bruto,81.1
+2019,CHIMBORAZO,Tasa de empleo global,98.7
+2019,CHIMBORAZO,Tasa de empleo no remunerado,32.4
+2019,CHIMBORAZO,Tasa de otro empleo no pleno,32.9
+2019,CHIMBORAZO,Tasa de participación bruta,56.7
+2019,CHIMBORAZO,Tasa de participación global,82.1
+2019,CHIMBORAZO,Tasa de subempleo,13.9
+2019,COTOPAXI,Sector informal,59.5
+2019,COTOPAXI,Tasa de desempleo,1.7
+2019,COTOPAXI,Tasa de empleo adecuado,26.2
+2019,COTOPAXI,Tasa de empleo bruto,80.8
+2019,COTOPAXI,Tasa de empleo global,98.3
+2019,COTOPAXI,Tasa de empleo no remunerado,24.1
+2019,COTOPAXI,Tasa de otro empleo no pleno,32.5
+2019,COTOPAXI,Tasa de participación bruta,59.2
+2019,COTOPAXI,Tasa de participación global,82.2
+2019,COTOPAXI,Tasa de subempleo,15.3
+2019,EL ORO,Sector informal,36.0
+2019,EL ORO,Tasa de desempleo,4.9
+2019,EL ORO,Tasa de empleo adecuado,47.2
+2019,EL ORO,Tasa de empleo bruto,62.5
+2019,EL ORO,Tasa de empleo global,95.1
+2019,EL ORO,Tasa de empleo no remunerado,6.8
+2019,EL ORO,Tasa de otro empleo no pleno,25.8
+2019,EL ORO,Tasa de participación bruta,47.2
+2019,EL ORO,Tasa de participación global,65.7
+2019,EL ORO,Tasa de subempleo,15.3
+2019,ESMERALDAS,Sector informal,51.3
+2019,ESMERALDAS,Tasa de desempleo,10.4
+2019,ESMERALDAS,Tasa de empleo adecuado,24.0
+2019,ESMERALDAS,Tasa de empleo bruto,55.7
+2019,ESMERALDAS,Tasa de empleo global,89.6
+2019,ESMERALDAS,Tasa de empleo no remunerado,8.5
+2019,ESMERALDAS,Tasa de otro empleo no pleno,34.2
+2019,ESMERALDAS,Tasa de participación bruta,40.6
+2019,ESMERALDAS,Tasa de participación global,62.2
+2019,ESMERALDAS,Tasa de subempleo,22.8
+2019,GALAPAGOS,Sector informal,15.9
+2019,GALAPAGOS,Tasa de desempleo,2.1
+2019,GALAPAGOS,Tasa de empleo adecuado,65.2
+2019,GALAPAGOS,Tasa de empleo bruto,74.8
+2019,GALAPAGOS,Tasa de empleo global,97.9
+2019,GALAPAGOS,Tasa de empleo no remunerado,5.3
+2019,GALAPAGOS,Tasa de otro empleo no pleno,17.6
+2019,GALAPAGOS,Tasa de participación bruta,54.9
+2019,GALAPAGOS,Tasa de participación global,76.5
+2019,GALAPAGOS,Tasa de subempleo,9.4
+2019,GUAYAS,Sector informal,45.4
+2019,GUAYAS,Tasa de desempleo,3.1
+2019,GUAYAS,Tasa de empleo adecuado,45.0
+2019,GUAYAS,Tasa de empleo bruto,61.8
+2019,GUAYAS,Tasa de empleo global,96.9
+2019,GUAYAS,Tasa de empleo no remunerado,5.4
+2019,GUAYAS,Tasa de otro empleo no pleno,23.7
+2019,GUAYAS,Tasa de participación bruta,45.3
+2019,GUAYAS,Tasa de participación global,63.8
+2019,GUAYAS,Tasa de subempleo,21.8
+2019,IMBABURA,Sector informal,47.7
+2019,IMBABURA,Tasa de desempleo,6.8
+2019,IMBABURA,Tasa de empleo adecuado,31.6
+2019,IMBABURA,Tasa de empleo bruto,60.3
+2019,IMBABURA,Tasa de empleo global,93.2
+2019,IMBABURA,Tasa de empleo no remunerado,11.1
+2019,IMBABURA,Tasa de otro empleo no pleno,33.9
+2019,IMBABURA,Tasa de participación bruta,46.2
+2019,IMBABURA,Tasa de participación global,64.7
+2019,IMBABURA,Tasa de subempleo,16.3
+2019,LOJA,Sector informal,61.2
+2019,LOJA,Tasa de desempleo,3.6
+2019,LOJA,Tasa de empleo adecuado,26.9
+2019,LOJA,Tasa de empleo bruto,71.5
+2019,LOJA,Tasa de empleo global,96.4
+2019,LOJA,Tasa de empleo no remunerado,22.0
+2019,LOJA,Tasa de otro empleo no pleno,30.8
+2019,LOJA,Tasa de participación bruta,53.7
+2019,LOJA,Tasa de participación global,74.2
+2019,LOJA,Tasa de subempleo,16.7
+2019,LOS RIOS,Sector informal,50.9
+2019,LOS RIOS,Tasa de desempleo,2.8
+2019,LOS RIOS,Tasa de empleo adecuado,31.9
+2019,LOS RIOS,Tasa de empleo bruto,62.0
+2019,LOS RIOS,Tasa de empleo global,97.2
+2019,LOS RIOS,Tasa de empleo no remunerado,7.6
+2019,LOS RIOS,Tasa de otro empleo no pleno,30.7
+2019,LOS RIOS,Tasa de participación bruta,45.4
+2019,LOS RIOS,Tasa de participación global,63.8
+2019,LOS RIOS,Tasa de subempleo,27.0
+2019,MANABI,Sector informal,59.7
+2019,MANABI,Tasa de desempleo,2.3
+2019,MANABI,Tasa de empleo adecuado,30.1
+2019,MANABI,Tasa de empleo bruto,62.6
+2019,MANABI,Tasa de empleo global,97.7
+2019,MANABI,Tasa de empleo no remunerado,11.5
+2019,MANABI,Tasa de otro empleo no pleno,31.6
+2019,MANABI,Tasa de participación bruta,46.9
+2019,MANABI,Tasa de participación global,64.1
+2019,MANABI,Tasa de subempleo,24.4
+2019,MORONA SANTIAGO,Sector informal,79.9
+2019,MORONA SANTIAGO,Tasa de desempleo,1.3
+2019,MORONA SANTIAGO,Tasa de empleo adecuado,15.7
+2019,MORONA SANTIAGO,Tasa de empleo bruto,87.1
+2019,MORONA SANTIAGO,Tasa de empleo global,98.7
+2019,MORONA SANTIAGO,Tasa de empleo no remunerado,39.2
+2019,MORONA SANTIAGO,Tasa de otro empleo no pleno,29.0
+2019,MORONA SANTIAGO,Tasa de participación bruta,48.3
+2019,MORONA SANTIAGO,Tasa de participación global,88.2
+2019,MORONA SANTIAGO,Tasa de subempleo,14.8
+2019,NACIONAL,Sector informal,47.3
+2019,NACIONAL,Tasa de desempleo,4.2
+2019,NACIONAL,Tasa de empleo adecuado,38.3
+2019,NACIONAL,Tasa de empleo bruto,64.5
+2019,NACIONAL,Tasa de empleo global,95.8
+2019,NACIONAL,Tasa de empleo no remunerado,11.5
+2019,NACIONAL,Tasa de otro empleo no pleno,27.4
+2019,NACIONAL,Tasa de participación bruta,47.8
+2019,NACIONAL,Tasa de participación global,67.3
+2019,NACIONAL,Tasa de subempleo,18.2
+2019,NAPO,Sector informal,70.4
+2019,NAPO,Tasa de desempleo,2.2
+2019,NAPO,Tasa de empleo adecuado,18.9
+2019,NAPO,Tasa de empleo bruto,80.7
+2019,NAPO,Tasa de empleo global,97.8
+2019,NAPO,Tasa de empleo no remunerado,31.8
+2019,NAPO,Tasa de otro empleo no pleno,26.4
+2019,NAPO,Tasa de participación bruta,49.3
+2019,NAPO,Tasa de participación global,82.6
+2019,NAPO,Tasa de subempleo,20.6
+2019,ORELLANA,Sector informal,70.2
+2019,ORELLANA,Tasa de desempleo,1.8
+2019,ORELLANA,Tasa de empleo adecuado,20.3
+2019,ORELLANA,Tasa de empleo bruto,81.3
+2019,ORELLANA,Tasa de empleo global,98.2
+2019,ORELLANA,Tasa de empleo no remunerado,37.1
+2019,ORELLANA,Tasa de otro empleo no pleno,29.7
+2019,ORELLANA,Tasa de participación bruta,45.4
+2019,ORELLANA,Tasa de participación global,82.8
+2019,ORELLANA,Tasa de subempleo,11.0
+2019,PASTAZA,Sector informal,67.7
+2019,PASTAZA,Tasa de desempleo,1.9
+2019,PASTAZA,Tasa de empleo adecuado,22.4
+2019,PASTAZA,Tasa de empleo bruto,82.5
+2019,PASTAZA,Tasa de empleo global,98.1
+2019,PASTAZA,Tasa de empleo no remunerado,31.3
+2019,PASTAZA,Tasa de otro empleo no pleno,28.0
+2019,PASTAZA,Tasa de participación bruta,46.9
+2019,PASTAZA,Tasa de participación global,84.1
+2019,PASTAZA,Tasa de subempleo,16.2
+2019,PICHINCHA,Sector informal,23.6
+2019,PICHINCHA,Tasa de desempleo,8.0
+2019,PICHINCHA,Tasa de empleo adecuado,53.0
+2019,PICHINCHA,Tasa de empleo bruto,59.2
+2019,PICHINCHA,Tasa de empleo global,92.0
+2019,PICHINCHA,Tasa de empleo no remunerado,4.5
+2019,PICHINCHA,Tasa de otro empleo no pleno,21.0
+2019,PICHINCHA,Tasa de participación bruta,48.0
+2019,PICHINCHA,Tasa de participación global,64.4
+2019,PICHINCHA,Tasa de subempleo,12.5
+2019,SANTA ELENA,Sector informal,53.0
+2019,SANTA ELENA,Tasa de desempleo,2.8
+2019,SANTA ELENA,Tasa de empleo adecuado,33.9
+2019,SANTA ELENA,Tasa de empleo bruto,59.4
+2019,SANTA ELENA,Tasa de empleo global,97.2
+2019,SANTA ELENA,Tasa de empleo no remunerado,6.5
+2019,SANTA ELENA,Tasa de otro empleo no pleno,31.3
+2019,SANTA ELENA,Tasa de participación bruta,41.3
+2019,SANTA ELENA,Tasa de participación global,61.1
+2019,SANTA ELENA,Tasa de subempleo,25.0
+2019,SANTO DOMINGO DE LOS TSACHILAS,Sector informal,46.9
+2019,SANTO DOMINGO DE LOS TSACHILAS,Tasa de desempleo,2.8
+2019,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo adecuado,37.2
+2019,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo bruto,63.3
+2019,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo global,97.2
+2019,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo no remunerado,7.5
+2019,SANTO DOMINGO DE LOS TSACHILAS,Tasa de otro empleo no pleno,28.8
+2019,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación bruta,45.1
+2019,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación global,65.2
+2019,SANTO DOMINGO DE LOS TSACHILAS,Tasa de subempleo,22.6
+2019,SUCUMBIOS,Sector informal,60.9
+2019,SUCUMBIOS,Tasa de desempleo,4.7
+2019,SUCUMBIOS,Tasa de empleo adecuado,27.1
+2019,SUCUMBIOS,Tasa de empleo bruto,65.7
+2019,SUCUMBIOS,Tasa de empleo global,95.3
+2019,SUCUMBIOS,Tasa de empleo no remunerado,18.5
+2019,SUCUMBIOS,Tasa de otro empleo no pleno,33.4
+2019,SUCUMBIOS,Tasa de participación bruta,43.2
+2019,SUCUMBIOS,Tasa de participación global,68.9
+2019,SUCUMBIOS,Tasa de subempleo,16.1
+2019,TUNGURAHUA,Sector informal,48.9
+2019,TUNGURAHUA,Tasa de desempleo,2.2
+2019,TUNGURAHUA,Tasa de empleo adecuado,32.9
+2019,TUNGURAHUA,Tasa de empleo bruto,75.0
+2019,TUNGURAHUA,Tasa de empleo global,97.8
+2019,TUNGURAHUA,Tasa de empleo no remunerado,19.0
+2019,TUNGURAHUA,Tasa de otro empleo no pleno,30.2
+2019,TUNGURAHUA,Tasa de participación bruta,57.7
+2019,TUNGURAHUA,Tasa de participación global,76.7
+2019,TUNGURAHUA,Tasa de subempleo,15.3
+2019,ZAMORA CHINCHIPE,Sector informal,63.1
+2019,ZAMORA CHINCHIPE,Tasa de desempleo,3.1
+2019,ZAMORA CHINCHIPE,Tasa de empleo adecuado,27.4
+2019,ZAMORA CHINCHIPE,Tasa de empleo bruto,72.8
+2019,ZAMORA CHINCHIPE,Tasa de empleo global,96.9
+2019,ZAMORA CHINCHIPE,Tasa de empleo no remunerado,22.4
+2019,ZAMORA CHINCHIPE,Tasa de otro empleo no pleno,29.9
+2019,ZAMORA CHINCHIPE,Tasa de participación bruta,47.0
+2019,ZAMORA CHINCHIPE,Tasa de participación global,75.2
+2019,ZAMORA CHINCHIPE,Tasa de subempleo,17.2
+2021,AZUAY,Sector informal,44.7
+2021,AZUAY,Tasa de desempleo,5.1
+2021,AZUAY,Tasa de empleo adecuado,38.8
+2021,AZUAY,Tasa de empleo bruto,66.5
+2021,AZUAY,Tasa de empleo global,94.9
+2021,AZUAY,Tasa de empleo no remunerado,10.9
+2021,AZUAY,Tasa de otro empleo no pleno,25.7
+2021,AZUAY,Tasa de participación bruta,50.6
+2021,AZUAY,Tasa de participación global,70.1
+2021,AZUAY,Tasa de subempleo,19.2
+2021,BOLIVAR,Sector informal,72.1
+2021,BOLIVAR,Tasa de desempleo,1.1
+2021,BOLIVAR,Tasa de empleo adecuado,17.0
+2021,BOLIVAR,Tasa de empleo bruto,67.4
+2021,BOLIVAR,Tasa de empleo global,98.9
+2021,BOLIVAR,Tasa de empleo no remunerado,26.2
+2021,BOLIVAR,Tasa de otro empleo no pleno,34.4
+2021,BOLIVAR,Tasa de participación bruta,50.6
+2021,BOLIVAR,Tasa de participación global,68.1
+2021,BOLIVAR,Tasa de subempleo,20.8
+2021,CARCHI,Sector informal,53.9
+2021,CARCHI,Tasa de desempleo,6.3
+2021,CARCHI,Tasa de empleo adecuado,24.7
+2021,CARCHI,Tasa de empleo bruto,58.8
+2021,CARCHI,Tasa de empleo global,93.7
+2021,CARCHI,Tasa de empleo no remunerado,9.8
+2021,CARCHI,Tasa de otro empleo no pleno,33.3
+2021,CARCHI,Tasa de participación bruta,47.0
+2021,CARCHI,Tasa de participación global,62.8
+2021,CARCHI,Tasa de subempleo,25.6
+2021,CAÑAR,Sector informal,51.1
+2021,CAÑAR,Tasa de desempleo,4.0
+2021,CAÑAR,Tasa de empleo adecuado,26.8
+2021,CAÑAR,Tasa de empleo bruto,71.2
+2021,CAÑAR,Tasa de empleo global,96.0
+2021,CAÑAR,Tasa de empleo no remunerado,18.5
+2021,CAÑAR,Tasa de otro empleo no pleno,29.4
+2021,CAÑAR,Tasa de participación bruta,52.8
+2021,CAÑAR,Tasa de participación global,74.2
+2021,CAÑAR,Tasa de subempleo,21.1
+2021,CHIMBORAZO,Sector informal,67.6
+2021,CHIMBORAZO,Tasa de desempleo,2.3
+2021,CHIMBORAZO,Tasa de empleo adecuado,16.1
+2021,CHIMBORAZO,Tasa de empleo bruto,79.9
+2021,CHIMBORAZO,Tasa de empleo global,97.7
+2021,CHIMBORAZO,Tasa de empleo no remunerado,26.7
+2021,CHIMBORAZO,Tasa de otro empleo no pleno,30.2
+2021,CHIMBORAZO,Tasa de participación bruta,56.9
+2021,CHIMBORAZO,Tasa de participación global,81.8
+2021,CHIMBORAZO,Tasa de subempleo,24.5
+2021,COTOPAXI,Sector informal,54.7
+2021,COTOPAXI,Tasa de desempleo,2.8
+2021,COTOPAXI,Tasa de empleo adecuado,25.6
+2021,COTOPAXI,Tasa de empleo bruto,78.2
+2021,COTOPAXI,Tasa de empleo global,97.2
+2021,COTOPAXI,Tasa de empleo no remunerado,20.0
+2021,COTOPAXI,Tasa de otro empleo no pleno,27.5
+2021,COTOPAXI,Tasa de participación bruta,58.5
+2021,COTOPAXI,Tasa de participación global,80.4
+2021,COTOPAXI,Tasa de subempleo,24.0
+2021,EL ORO,Sector informal,40.1
+2021,EL ORO,Tasa de desempleo,6.9
+2021,EL ORO,Tasa de empleo adecuado,37.2
+2021,EL ORO,Tasa de empleo bruto,61.1
+2021,EL ORO,Tasa de empleo global,93.1
+2021,EL ORO,Tasa de empleo no remunerado,6.8
+2021,EL ORO,Tasa de otro empleo no pleno,23.7
+2021,EL ORO,Tasa de participación bruta,47.5
+2021,EL ORO,Tasa de participación global,65.6
+2021,EL ORO,Tasa de subempleo,25.2
+2021,ESMERALDAS,Sector informal,59.6
+2021,ESMERALDAS,Tasa de desempleo,10.0
+2021,ESMERALDAS,Tasa de empleo adecuado,21.7
+2021,ESMERALDAS,Tasa de empleo bruto,52.5
+2021,ESMERALDAS,Tasa de empleo global,90.0
+2021,ESMERALDAS,Tasa de empleo no remunerado,10.6
+2021,ESMERALDAS,Tasa de otro empleo no pleno,33.3
+2021,ESMERALDAS,Tasa de participación bruta,37.9
+2021,ESMERALDAS,Tasa de participación global,58.4
+2021,ESMERALDAS,Tasa de subempleo,24.1
+2021,GALAPAGOS,Sector informal,18.0
+2021,GALAPAGOS,Tasa de desempleo,9.3
+2021,GALAPAGOS,Tasa de empleo adecuado,36.0
+2021,GALAPAGOS,Tasa de empleo bruto,67.3
+2021,GALAPAGOS,Tasa de empleo global,90.7
+2021,GALAPAGOS,Tasa de empleo no remunerado,4.8
+2021,GALAPAGOS,Tasa de otro empleo no pleno,23.6
+2021,GALAPAGOS,Tasa de participación bruta,51.4
+2021,GALAPAGOS,Tasa de participación global,74.3
+2021,GALAPAGOS,Tasa de subempleo,25.7
+2021,GUAYAS,Sector informal,49.4
+2021,GUAYAS,Tasa de desempleo,3.9
+2021,GUAYAS,Tasa de empleo adecuado,37.4
+2021,GUAYAS,Tasa de empleo bruto,60.1
+2021,GUAYAS,Tasa de empleo global,96.1
+2021,GUAYAS,Tasa de empleo no remunerado,6.0
+2021,GUAYAS,Tasa de otro empleo no pleno,27.7
+2021,GUAYAS,Tasa de participación bruta,43.6
+2021,GUAYAS,Tasa de participación global,62.5
+2021,GUAYAS,Tasa de subempleo,23.7
+2021,IMBABURA,Sector informal,51.9
+2021,IMBABURA,Tasa de desempleo,6.0
+2021,IMBABURA,Tasa de empleo adecuado,30.1
+2021,IMBABURA,Tasa de empleo bruto,59.3
+2021,IMBABURA,Tasa de empleo global,94.0
+2021,IMBABURA,Tasa de empleo no remunerado,11.9
+2021,IMBABURA,Tasa de otro empleo no pleno,31.0
+2021,IMBABURA,Tasa de participación bruta,45.9
+2021,IMBABURA,Tasa de participación global,63.1
+2021,IMBABURA,Tasa de subempleo,20.3
+2021,LOJA,Sector informal,59.5
+2021,LOJA,Tasa de desempleo,4.1
+2021,LOJA,Tasa de empleo adecuado,26.0
+2021,LOJA,Tasa de empleo bruto,67.1
+2021,LOJA,Tasa de empleo global,95.9
+2021,LOJA,Tasa de empleo no remunerado,19.6
+2021,LOJA,Tasa de otro empleo no pleno,30.2
+2021,LOJA,Tasa de participación bruta,52.3
+2021,LOJA,Tasa de participación global,69.9
+2021,LOJA,Tasa de subempleo,20.0
+2021,LOS RIOS,Sector informal,51.2
+2021,LOS RIOS,Tasa de desempleo,2.8
+2021,LOS RIOS,Tasa de empleo adecuado,28.6
+2021,LOS RIOS,Tasa de empleo bruto,60.3
+2021,LOS RIOS,Tasa de empleo global,97.2
+2021,LOS RIOS,Tasa de empleo no remunerado,8.8
+2021,LOS RIOS,Tasa de otro empleo no pleno,33.6
+2021,LOS RIOS,Tasa de participación bruta,43.7
+2021,LOS RIOS,Tasa de participación global,62.0
+2021,LOS RIOS,Tasa de subempleo,26.0
+2021,MANABI,Sector informal,60.1
+2021,MANABI,Tasa de desempleo,2.6
+2021,MANABI,Tasa de empleo adecuado,26.9
+2021,MANABI,Tasa de empleo bruto,59.7
+2021,MANABI,Tasa de empleo global,97.4
+2021,MANABI,Tasa de empleo no remunerado,10.7
+2021,MANABI,Tasa de otro empleo no pleno,32.3
+2021,MANABI,Tasa de participación bruta,44.2
+2021,MANABI,Tasa de participación global,61.3
+2021,MANABI,Tasa de subempleo,26.8
+2021,MORONA SANTIAGO,Sector informal,80.3
+2021,MORONA SANTIAGO,Tasa de desempleo,1.4
+2021,MORONA SANTIAGO,Tasa de empleo adecuado,13.9
+2021,MORONA SANTIAGO,Tasa de empleo bruto,82.9
+2021,MORONA SANTIAGO,Tasa de empleo global,98.6
+2021,MORONA SANTIAGO,Tasa de empleo no remunerado,31.8
+2021,MORONA SANTIAGO,Tasa de otro empleo no pleno,31.0
+2021,MORONA SANTIAGO,Tasa de participación bruta,45.2
+2021,MORONA SANTIAGO,Tasa de participación global,84.1
+2021,MORONA SANTIAGO,Tasa de subempleo,21.9
+2021,NACIONAL,Sector informal,49.5
+2021,NACIONAL,Tasa de desempleo,5.2
+2021,NACIONAL,Tasa de empleo adecuado,32.5
+2021,NACIONAL,Tasa de empleo bruto,62.5
+2021,NACIONAL,Tasa de empleo global,94.8
+2021,NACIONAL,Tasa de empleo no remunerado,11.1
+2021,NACIONAL,Tasa de otro empleo no pleno,27.2
+2021,NACIONAL,Tasa de participación bruta,46.9
+2021,NACIONAL,Tasa de participación global,66.0
+2021,NACIONAL,Tasa de subempleo,23.2
+2021,NAPO,Sector informal,73.6
+2021,NAPO,Tasa de desempleo,2.3
+2021,NAPO,Tasa de empleo adecuado,14.2
+2021,NAPO,Tasa de empleo bruto,84.2
+2021,NAPO,Tasa de empleo global,97.7
+2021,NAPO,Tasa de empleo no remunerado,30.4
+2021,NAPO,Tasa de otro empleo no pleno,24.3
+2021,NAPO,Tasa de participación bruta,52.1
+2021,NAPO,Tasa de participación global,86.1
+2021,NAPO,Tasa de subempleo,28.7
+2021,ORELLANA,Sector informal,69.4
+2021,ORELLANA,Tasa de desempleo,2.6
+2021,ORELLANA,Tasa de empleo adecuado,17.6
+2021,ORELLANA,Tasa de empleo bruto,84.0
+2021,ORELLANA,Tasa de empleo global,97.4
+2021,ORELLANA,Tasa de empleo no remunerado,30.2
+2021,ORELLANA,Tasa de otro empleo no pleno,26.0
+2021,ORELLANA,Tasa de participación bruta,48.9
+2021,ORELLANA,Tasa de participación global,86.2
+2021,ORELLANA,Tasa de subempleo,23.6
+2021,PASTAZA,Sector informal,72.5
+2021,PASTAZA,Tasa de desempleo,2.0
+2021,PASTAZA,Tasa de empleo adecuado,18.9
+2021,PASTAZA,Tasa de empleo bruto,84.1
+2021,PASTAZA,Tasa de empleo global,98.0
+2021,PASTAZA,Tasa de empleo no remunerado,32.8
+2021,PASTAZA,Tasa de otro empleo no pleno,25.2
+2021,PASTAZA,Tasa de participación bruta,51.6
+2021,PASTAZA,Tasa de participación global,85.8
+2021,PASTAZA,Tasa de subempleo,20.9
+2021,PICHINCHA,Sector informal,28.7
+2021,PICHINCHA,Tasa de desempleo,10.8
+2021,PICHINCHA,Tasa de empleo adecuado,43.6
+2021,PICHINCHA,Tasa de empleo bruto,56.6
+2021,PICHINCHA,Tasa de empleo global,89.2
+2021,PICHINCHA,Tasa de empleo no remunerado,4.8
+2021,PICHINCHA,Tasa de otro empleo no pleno,17.9
+2021,PICHINCHA,Tasa de participación bruta,47.6
+2021,PICHINCHA,Tasa de participación global,63.4
+2021,PICHINCHA,Tasa de subempleo,21.7
+2021,SANTA ELENA,Sector informal,56.1
+2021,SANTA ELENA,Tasa de desempleo,3.6
+2021,SANTA ELENA,Tasa de empleo adecuado,30.3
+2021,SANTA ELENA,Tasa de empleo bruto,55.6
+2021,SANTA ELENA,Tasa de empleo global,96.4
+2021,SANTA ELENA,Tasa de empleo no remunerado,4.8
+2021,SANTA ELENA,Tasa de otro empleo no pleno,32.7
+2021,SANTA ELENA,Tasa de participación bruta,39.3
+2021,SANTA ELENA,Tasa de participación global,57.7
+2021,SANTA ELENA,Tasa de subempleo,28.2
+2021,SANTO DOMINGO DE LOS TSACHILAS,Sector informal,45.6
+2021,SANTO DOMINGO DE LOS TSACHILAS,Tasa de desempleo,3.7
+2021,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo adecuado,32.2
+2021,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo bruto,62.6
+2021,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo global,96.3
+2021,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo no remunerado,10.8
+2021,SANTO DOMINGO DE LOS TSACHILAS,Tasa de otro empleo no pleno,30.6
+2021,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación bruta,45.8
+2021,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación global,65.0
+2021,SANTO DOMINGO DE LOS TSACHILAS,Tasa de subempleo,21.6
+2021,SUCUMBIOS,Sector informal,63.7
+2021,SUCUMBIOS,Tasa de desempleo,5.4
+2021,SUCUMBIOS,Tasa de empleo adecuado,24.8
+2021,SUCUMBIOS,Tasa de empleo bruto,64.5
+2021,SUCUMBIOS,Tasa de empleo global,94.6
+2021,SUCUMBIOS,Tasa de empleo no remunerado,22.4
+2021,SUCUMBIOS,Tasa de otro empleo no pleno,33.5
+2021,SUCUMBIOS,Tasa de participación bruta,43.5
+2021,SUCUMBIOS,Tasa de participación global,68.2
+2021,SUCUMBIOS,Tasa de subempleo,13.6
+2021,TUNGURAHUA,Sector informal,52.4
+2021,TUNGURAHUA,Tasa de desempleo,3.1
+2021,TUNGURAHUA,Tasa de empleo adecuado,24.5
+2021,TUNGURAHUA,Tasa de empleo bruto,76.6
+2021,TUNGURAHUA,Tasa de empleo global,96.9
+2021,TUNGURAHUA,Tasa de empleo no remunerado,18.1
+2021,TUNGURAHUA,Tasa de otro empleo no pleno,28.0
+2021,TUNGURAHUA,Tasa de participación bruta,59.7
+2021,TUNGURAHUA,Tasa de participación global,79.0
+2021,TUNGURAHUA,Tasa de subempleo,25.9
+2021,ZAMORA CHINCHIPE,Sector informal,59.6
+2021,ZAMORA CHINCHIPE,Tasa de desempleo,3.0
+2021,ZAMORA CHINCHIPE,Tasa de empleo adecuado,30.8
+2021,ZAMORA CHINCHIPE,Tasa de empleo bruto,73.5
+2021,ZAMORA CHINCHIPE,Tasa de empleo global,97.0
+2021,ZAMORA CHINCHIPE,Tasa de empleo no remunerado,21.5
+2021,ZAMORA CHINCHIPE,Tasa de otro empleo no pleno,27.7
+2021,ZAMORA CHINCHIPE,Tasa de participación bruta,50.8
+2021,ZAMORA CHINCHIPE,Tasa de participación global,75.8
+2021,ZAMORA CHINCHIPE,Tasa de subempleo,16.9
+2022,AZUAY,Sector informal,46.7
+2022,AZUAY,Tasa de desempleo,3.3
+2022,AZUAY,Tasa de empleo adecuado,39.9
+2022,AZUAY,Tasa de empleo bruto,69.7
+2022,AZUAY,Tasa de empleo global,96.7
+2022,AZUAY,Tasa de empleo no remunerado,11.4
+2022,AZUAY,Tasa de otro empleo no pleno,25.8
+2022,AZUAY,Tasa de participación bruta,52.1
+2022,AZUAY,Tasa de participación global,72.1
+2022,AZUAY,Tasa de subempleo,19.5
+2022,BOLIVAR,Sector informal,70.3
+2022,BOLIVAR,Tasa de desempleo,0.9
+2022,BOLIVAR,Tasa de empleo adecuado,19.4
+2022,BOLIVAR,Tasa de empleo bruto,66.2
+2022,BOLIVAR,Tasa de empleo global,99.1
+2022,BOLIVAR,Tasa de empleo no remunerado,19.4
+2022,BOLIVAR,Tasa de otro empleo no pleno,38.6
+2022,BOLIVAR,Tasa de participación bruta,50.1
+2022,BOLIVAR,Tasa de participación global,66.9
+2022,BOLIVAR,Tasa de subempleo,21.5
+2022,CARCHI,Sector informal,51.7
+2022,CARCHI,Tasa de desempleo,5.9
+2022,CARCHI,Tasa de empleo adecuado,28.7
+2022,CARCHI,Tasa de empleo bruto,59.0
+2022,CARCHI,Tasa de empleo global,94.1
+2022,CARCHI,Tasa de empleo no remunerado,9.1
+2022,CARCHI,Tasa de otro empleo no pleno,32.3
+2022,CARCHI,Tasa de participación bruta,46.8
+2022,CARCHI,Tasa de participación global,62.7
+2022,CARCHI,Tasa de subempleo,24.0
+2022,CAÑAR,Sector informal,55.3
+2022,CAÑAR,Tasa de desempleo,3.7
+2022,CAÑAR,Tasa de empleo adecuado,28.9
+2022,CAÑAR,Tasa de empleo bruto,71.1
+2022,CAÑAR,Tasa de empleo global,96.3
+2022,CAÑAR,Tasa de empleo no remunerado,17.4
+2022,CAÑAR,Tasa de otro empleo no pleno,26.7
+2022,CAÑAR,Tasa de participación bruta,52.0
+2022,CAÑAR,Tasa de participación global,73.8
+2022,CAÑAR,Tasa de subempleo,23.4
+2022,CHIMBORAZO,Sector informal,70.3
+2022,CHIMBORAZO,Tasa de desempleo,2.0
+2022,CHIMBORAZO,Tasa de empleo adecuado,16.7
+2022,CHIMBORAZO,Tasa de empleo bruto,80.2
+2022,CHIMBORAZO,Tasa de empleo global,98.0
+2022,CHIMBORAZO,Tasa de empleo no remunerado,26.0
+2022,CHIMBORAZO,Tasa de otro empleo no pleno,32.7
+2022,CHIMBORAZO,Tasa de participación bruta,58.1
+2022,CHIMBORAZO,Tasa de participación global,81.9
+2022,CHIMBORAZO,Tasa de subempleo,22.6
+2022,COTOPAXI,Sector informal,62.1
+2022,COTOPAXI,Tasa de desempleo,1.7
+2022,COTOPAXI,Tasa de empleo adecuado,24.4
+2022,COTOPAXI,Tasa de empleo bruto,83.1
+2022,COTOPAXI,Tasa de empleo global,98.3
+2022,COTOPAXI,Tasa de empleo no remunerado,21.4
+2022,COTOPAXI,Tasa de otro empleo no pleno,32.9
+2022,COTOPAXI,Tasa de participación bruta,61.2
+2022,COTOPAXI,Tasa de participación global,84.5
+2022,COTOPAXI,Tasa de subempleo,19.4
+2022,EL ORO,Sector informal,43.3
+2022,EL ORO,Tasa de desempleo,6.0
+2022,EL ORO,Tasa de empleo adecuado,37.7
+2022,EL ORO,Tasa de empleo bruto,62.7
+2022,EL ORO,Tasa de empleo global,94.0
+2022,EL ORO,Tasa de empleo no remunerado,5.8
+2022,EL ORO,Tasa de otro empleo no pleno,24.1
+2022,EL ORO,Tasa de participación bruta,48.3
+2022,EL ORO,Tasa de participación global,66.7
+2022,EL ORO,Tasa de subempleo,26.5
+2022,ESMERALDAS,Sector informal,61.1
+2022,ESMERALDAS,Tasa de desempleo,9.1
+2022,ESMERALDAS,Tasa de empleo adecuado,23.2
+2022,ESMERALDAS,Tasa de empleo bruto,51.9
+2022,ESMERALDAS,Tasa de empleo global,90.9
+2022,ESMERALDAS,Tasa de empleo no remunerado,9.6
+2022,ESMERALDAS,Tasa de otro empleo no pleno,33.4
+2022,ESMERALDAS,Tasa de participación bruta,37.6
+2022,ESMERALDAS,Tasa de participación global,57.1
+2022,ESMERALDAS,Tasa de subempleo,24.7
+2022,GALAPAGOS,Sector informal,13.1
+2022,GALAPAGOS,Tasa de desempleo,5.6
+2022,GALAPAGOS,Tasa de empleo adecuado,52.5
+2022,GALAPAGOS,Tasa de empleo bruto,67.6
+2022,GALAPAGOS,Tasa de empleo global,94.4
+2022,GALAPAGOS,Tasa de empleo no remunerado,3.3
+2022,GALAPAGOS,Tasa de otro empleo no pleno,25.0
+2022,GALAPAGOS,Tasa de participación bruta,51.5
+2022,GALAPAGOS,Tasa de participación global,71.6
+2022,GALAPAGOS,Tasa de subempleo,13.3
+2022,GUAYAS,Sector informal,48.1
+2022,GUAYAS,Tasa de desempleo,3.6
+2022,GUAYAS,Tasa de empleo adecuado,39.7
+2022,GUAYAS,Tasa de empleo bruto,59.8
+2022,GUAYAS,Tasa de empleo global,96.4
+2022,GUAYAS,Tasa de empleo no remunerado,4.1
+2022,GUAYAS,Tasa de otro empleo no pleno,28.9
+2022,GUAYAS,Tasa de participación bruta,43.4
+2022,GUAYAS,Tasa de participación global,62.1
+2022,GUAYAS,Tasa de subempleo,23.3
+2022,IMBABURA,Sector informal,54.6
+2022,IMBABURA,Tasa de desempleo,7.1
+2022,IMBABURA,Tasa de empleo adecuado,32.7
+2022,IMBABURA,Tasa de empleo bruto,58.3
+2022,IMBABURA,Tasa de empleo global,92.9
+2022,IMBABURA,Tasa de empleo no remunerado,9.1
+2022,IMBABURA,Tasa de otro empleo no pleno,31.8
+2022,IMBABURA,Tasa de participación bruta,46.1
+2022,IMBABURA,Tasa de participación global,62.8
+2022,IMBABURA,Tasa de subempleo,19.1
+2022,LOJA,Sector informal,64.7
+2022,LOJA,Tasa de desempleo,3.1
+2022,LOJA,Tasa de empleo adecuado,25.2
+2022,LOJA,Tasa de empleo bruto,70.4
+2022,LOJA,Tasa de empleo global,96.9
+2022,LOJA,Tasa de empleo no remunerado,20.1
+2022,LOJA,Tasa de otro empleo no pleno,28.7
+2022,LOJA,Tasa de participación bruta,52.8
+2022,LOJA,Tasa de participación global,72.7
+2022,LOJA,Tasa de subempleo,22.9
+2022,LOS RIOS,Sector informal,53.9
+2022,LOS RIOS,Tasa de desempleo,1.8
+2022,LOS RIOS,Tasa de empleo adecuado,27.9
+2022,LOS RIOS,Tasa de empleo bruto,60.4
+2022,LOS RIOS,Tasa de empleo global,98.2
+2022,LOS RIOS,Tasa de empleo no remunerado,6.4
+2022,LOS RIOS,Tasa de otro empleo no pleno,39.8
+2022,LOS RIOS,Tasa de participación bruta,44.0
+2022,LOS RIOS,Tasa de participación global,61.5
+2022,LOS RIOS,Tasa de subempleo,24.1
+2022,MANABI,Sector informal,58.2
+2022,MANABI,Tasa de desempleo,2.8
+2022,MANABI,Tasa de empleo adecuado,28.4
+2022,MANABI,Tasa de empleo bruto,57.9
+2022,MANABI,Tasa de empleo global,97.2
+2022,MANABI,Tasa de empleo no remunerado,7.1
+2022,MANABI,Tasa de otro empleo no pleno,35.7
+2022,MANABI,Tasa de participación bruta,42.6
+2022,MANABI,Tasa de participación global,59.6
+2022,MANABI,Tasa de subempleo,25.6
+2022,MORONA SANTIAGO,Sector informal,82.0
+2022,MORONA SANTIAGO,Tasa de desempleo,1.3
+2022,MORONA SANTIAGO,Tasa de empleo adecuado,13.9
+2022,MORONA SANTIAGO,Tasa de empleo bruto,84.7
+2022,MORONA SANTIAGO,Tasa de empleo global,98.7
+2022,MORONA SANTIAGO,Tasa de empleo no remunerado,33.1
+2022,MORONA SANTIAGO,Tasa de otro empleo no pleno,28.6
+2022,MORONA SANTIAGO,Tasa de participación bruta,46.6
+2022,MORONA SANTIAGO,Tasa de participación global,85.9
+2022,MORONA SANTIAGO,Tasa de subempleo,23.0
+2022,NACIONAL,Sector informal,50.6
+2022,NACIONAL,Tasa de desempleo,4.4
+2022,NACIONAL,Tasa de empleo adecuado,34.4
+2022,NACIONAL,Tasa de empleo bruto,63.1
+2022,NACIONAL,Tasa de empleo global,95.6
+2022,NACIONAL,Tasa de empleo no remunerado,9.9
+2022,NACIONAL,Tasa de otro empleo no pleno,28.8
+2022,NACIONAL,Tasa de participación bruta,46.9
+2022,NACIONAL,Tasa de participación global,65.9
+2022,NACIONAL,Tasa de subempleo,22.2
+2022,NAPO,Sector informal,78.2
+2022,NAPO,Tasa de desempleo,1.5
+2022,NAPO,Tasa de empleo adecuado,12.7
+2022,NAPO,Tasa de empleo bruto,85.9
+2022,NAPO,Tasa de empleo global,98.5
+2022,NAPO,Tasa de empleo no remunerado,33.7
+2022,NAPO,Tasa de otro empleo no pleno,25.0
+2022,NAPO,Tasa de participación bruta,52.2
+2022,NAPO,Tasa de participación global,87.2
+2022,NAPO,Tasa de subempleo,27.1
+2022,ORELLANA,Sector informal,72.5
+2022,ORELLANA,Tasa de desempleo,1.3
+2022,ORELLANA,Tasa de empleo adecuado,16.4
+2022,ORELLANA,Tasa de empleo bruto,88.3
+2022,ORELLANA,Tasa de empleo global,98.7
+2022,ORELLANA,Tasa de empleo no remunerado,36.5
+2022,ORELLANA,Tasa de otro empleo no pleno,26.8
+2022,ORELLANA,Tasa de participación bruta,53.1
+2022,ORELLANA,Tasa de participación global,89.5
+2022,ORELLANA,Tasa de subempleo,18.9
+2022,PASTAZA,Sector informal,79.8
+2022,PASTAZA,Tasa de desempleo,1.6
+2022,PASTAZA,Tasa de empleo adecuado,13.8
+2022,PASTAZA,Tasa de empleo bruto,88.7
+2022,PASTAZA,Tasa de empleo global,98.4
+2022,PASTAZA,Tasa de empleo no remunerado,37.3
+2022,PASTAZA,Tasa de otro empleo no pleno,30.2
+2022,PASTAZA,Tasa de participación bruta,50.0
+2022,PASTAZA,Tasa de participación global,90.1
+2022,PASTAZA,Tasa de subempleo,16.8
+2022,PICHINCHA,Sector informal,28.8
+2022,PICHINCHA,Tasa de desempleo,8.5
+2022,PICHINCHA,Tasa de empleo adecuado,48.2
+2022,PICHINCHA,Tasa de empleo bruto,58.0
+2022,PICHINCHA,Tasa de empleo global,91.5
+2022,PICHINCHA,Tasa de empleo no remunerado,4.4
+2022,PICHINCHA,Tasa de otro empleo no pleno,19.0
+2022,PICHINCHA,Tasa de participación bruta,47.9
+2022,PICHINCHA,Tasa de participación global,63.5
+2022,PICHINCHA,Tasa de subempleo,19.2
+2022,SANTA ELENA,Sector informal,57.5
+2022,SANTA ELENA,Tasa de desempleo,2.7
+2022,SANTA ELENA,Tasa de empleo adecuado,30.2
+2022,SANTA ELENA,Tasa de empleo bruto,56.2
+2022,SANTA ELENA,Tasa de empleo global,97.3
+2022,SANTA ELENA,Tasa de empleo no remunerado,4.5
+2022,SANTA ELENA,Tasa de otro empleo no pleno,33.9
+2022,SANTA ELENA,Tasa de participación bruta,39.7
+2022,SANTA ELENA,Tasa de participación global,57.7
+2022,SANTA ELENA,Tasa de subempleo,28.4
+2022,SANTO DOMINGO DE LOS TSACHILAS,Sector informal,51.6
+2022,SANTO DOMINGO DE LOS TSACHILAS,Tasa de desempleo,2.3
+2022,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo adecuado,35.8
+2022,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo bruto,60.2
+2022,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo global,97.7
+2022,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo no remunerado,6.7
+2022,SANTO DOMINGO DE LOS TSACHILAS,Tasa de otro empleo no pleno,30.8
+2022,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación bruta,43.4
+2022,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación global,61.6
+2022,SANTO DOMINGO DE LOS TSACHILAS,Tasa de subempleo,24.2
+2022,SUCUMBIOS,Sector informal,67.6
+2022,SUCUMBIOS,Tasa de desempleo,4.5
+2022,SUCUMBIOS,Tasa de empleo adecuado,22.7
+2022,SUCUMBIOS,Tasa de empleo bruto,66.9
+2022,SUCUMBIOS,Tasa de empleo global,95.5
+2022,SUCUMBIOS,Tasa de empleo no remunerado,18.9
+2022,SUCUMBIOS,Tasa de otro empleo no pleno,39.3
+2022,SUCUMBIOS,Tasa de participación bruta,39.1
+2022,SUCUMBIOS,Tasa de participación global,70.1
+2022,SUCUMBIOS,Tasa de subempleo,14.5
+2022,TUNGURAHUA,Sector informal,54.9
+2022,TUNGURAHUA,Tasa de desempleo,2.2
+2022,TUNGURAHUA,Tasa de empleo adecuado,27.0
+2022,TUNGURAHUA,Tasa de empleo bruto,78.1
+2022,TUNGURAHUA,Tasa de empleo global,97.8
+2022,TUNGURAHUA,Tasa de empleo no remunerado,17.5
+2022,TUNGURAHUA,Tasa de otro empleo no pleno,32.7
+2022,TUNGURAHUA,Tasa de participación bruta,60.0
+2022,TUNGURAHUA,Tasa de participación global,79.8
+2022,TUNGURAHUA,Tasa de subempleo,20.3
+2022,ZAMORA CHINCHIPE,Sector informal,65.1
+2022,ZAMORA CHINCHIPE,Tasa de desempleo,3.0
+2022,ZAMORA CHINCHIPE,Tasa de empleo adecuado,28.1
+2022,ZAMORA CHINCHIPE,Tasa de empleo bruto,73.8
+2022,ZAMORA CHINCHIPE,Tasa de empleo global,97.0
+2022,ZAMORA CHINCHIPE,Tasa de empleo no remunerado,19.6
+2022,ZAMORA CHINCHIPE,Tasa de otro empleo no pleno,27.7
+2022,ZAMORA CHINCHIPE,Tasa de participación bruta,49.7
+2022,ZAMORA CHINCHIPE,Tasa de participación global,76.1
+2022,ZAMORA CHINCHIPE,Tasa de subempleo,21.6
+2023,AZUAY,Sector informal,47.9
+2023,AZUAY,Tasa de desempleo,3.0
+2023,AZUAY,Tasa de empleo adecuado,40.2
+2023,AZUAY,Tasa de empleo bruto,69.6
+2023,AZUAY,Tasa de empleo global,97.0
+2023,AZUAY,Tasa de empleo no remunerado,10.4
+2023,AZUAY,Tasa de otro empleo no pleno,28.9
+2023,AZUAY,Tasa de participación bruta,50.7
+2023,AZUAY,Tasa de participación global,71.7
+2023,AZUAY,Tasa de subempleo,17.5
+2023,BOLIVAR,Sector informal,76.5
+2023,BOLIVAR,Tasa de desempleo,0.7
+2023,BOLIVAR,Tasa de empleo adecuado,19.5
+2023,BOLIVAR,Tasa de empleo bruto,62.3
+2023,BOLIVAR,Tasa de empleo global,99.3
+2023,BOLIVAR,Tasa de empleo no remunerado,18.3
+2023,BOLIVAR,Tasa de otro empleo no pleno,44.3
+2023,BOLIVAR,Tasa de participación bruta,46.8
+2023,BOLIVAR,Tasa de participación global,62.8
+2023,BOLIVAR,Tasa de subempleo,17.1
+2023,CARCHI,Sector informal,62.8
+2023,CARCHI,Tasa de desempleo,4.5
+2023,CARCHI,Tasa de empleo adecuado,27.7
+2023,CARCHI,Tasa de empleo bruto,63.3
+2023,CARCHI,Tasa de empleo global,95.5
+2023,CARCHI,Tasa de empleo no remunerado,14.0
+2023,CARCHI,Tasa de otro empleo no pleno,35.5
+2023,CARCHI,Tasa de participación bruta,46.2
+2023,CARCHI,Tasa de participación global,66.3
+2023,CARCHI,Tasa de subempleo,18.2
+2023,CAÑAR,Sector informal,60.2
+2023,CAÑAR,Tasa de desempleo,2.8
+2023,CAÑAR,Tasa de empleo adecuado,28.5
+2023,CAÑAR,Tasa de empleo bruto,73.0
+2023,CAÑAR,Tasa de empleo global,97.2
+2023,CAÑAR,Tasa de empleo no remunerado,23.8
+2023,CAÑAR,Tasa de otro empleo no pleno,29.1
+2023,CAÑAR,Tasa de participación bruta,50.5
+2023,CAÑAR,Tasa de participación global,75.1
+2023,CAÑAR,Tasa de subempleo,15.8
+2023,CHIMBORAZO,Sector informal,74.9
+2023,CHIMBORAZO,Tasa de desempleo,1.8
+2023,CHIMBORAZO,Tasa de empleo adecuado,16.2
+2023,CHIMBORAZO,Tasa de empleo bruto,83.2
+2023,CHIMBORAZO,Tasa de empleo global,98.2
+2023,CHIMBORAZO,Tasa de empleo no remunerado,30.3
+2023,CHIMBORAZO,Tasa de otro empleo no pleno,36.3
+2023,CHIMBORAZO,Tasa de participación bruta,63.4
+2023,CHIMBORAZO,Tasa de participación global,84.7
+2023,CHIMBORAZO,Tasa de subempleo,15.2
+2023,COTOPAXI,Sector informal,69.8
+2023,COTOPAXI,Tasa de desempleo,1.4
+2023,COTOPAXI,Tasa de empleo adecuado,21.7
+2023,COTOPAXI,Tasa de empleo bruto,88.6
+2023,COTOPAXI,Tasa de empleo global,98.6
+2023,COTOPAXI,Tasa de empleo no remunerado,26.8
+2023,COTOPAXI,Tasa de otro empleo no pleno,29.3
+2023,COTOPAXI,Tasa de participación bruta,58.2
+2023,COTOPAXI,Tasa de participación global,89.9
+2023,COTOPAXI,Tasa de subempleo,20.8
+2023,EL ORO,Sector informal,42.0
+2023,EL ORO,Tasa de desempleo,5.6
+2023,EL ORO,Tasa de empleo adecuado,40.1
+2023,EL ORO,Tasa de empleo bruto,61.5
+2023,EL ORO,Tasa de empleo global,94.4
+2023,EL ORO,Tasa de empleo no remunerado,5.0
+2023,EL ORO,Tasa de otro empleo no pleno,24.9
+2023,EL ORO,Tasa de participación bruta,47.9
+2023,EL ORO,Tasa de participación global,65.2
+2023,EL ORO,Tasa de subempleo,24.3
+2023,ESMERALDAS,Sector informal,63.7
+2023,ESMERALDAS,Tasa de desempleo,9.0
+2023,ESMERALDAS,Tasa de empleo adecuado,24.5
+2023,ESMERALDAS,Tasa de empleo bruto,52.0
+2023,ESMERALDAS,Tasa de empleo global,91.0
+2023,ESMERALDAS,Tasa de empleo no remunerado,9.3
+2023,ESMERALDAS,Tasa de otro empleo no pleno,34.1
+2023,ESMERALDAS,Tasa de participación bruta,37.9
+2023,ESMERALDAS,Tasa de participación global,57.2
+2023,ESMERALDAS,Tasa de subempleo,23.0
+2023,GALAPAGOS,Sector informal,14.9
+2023,GALAPAGOS,Tasa de desempleo,4.2
+2023,GALAPAGOS,Tasa de empleo adecuado,55.2
+2023,GALAPAGOS,Tasa de empleo bruto,67.0
+2023,GALAPAGOS,Tasa de empleo global,95.8
+2023,GALAPAGOS,Tasa de empleo no remunerado,3.9
+2023,GALAPAGOS,Tasa de otro empleo no pleno,26.3
+2023,GALAPAGOS,Tasa de participación bruta,50.9
+2023,GALAPAGOS,Tasa de participación global,70.0
+2023,GALAPAGOS,Tasa de subempleo,10.3
+2023,GUAYAS,Sector informal,49.5
+2023,GUAYAS,Tasa de desempleo,3.1
+2023,GUAYAS,Tasa de empleo adecuado,41.8
+2023,GUAYAS,Tasa de empleo bruto,56.9
+2023,GUAYAS,Tasa de empleo global,96.9
+2023,GUAYAS,Tasa de empleo no remunerado,3.2
+2023,GUAYAS,Tasa de otro empleo no pleno,30.7
+2023,GUAYAS,Tasa de participación bruta,41.5
+2023,GUAYAS,Tasa de participación global,58.7
+2023,GUAYAS,Tasa de subempleo,20.9
+2023,IMBABURA,Sector informal,54.7
+2023,IMBABURA,Tasa de desempleo,5.6
+2023,IMBABURA,Tasa de empleo adecuado,31.0
+2023,IMBABURA,Tasa de empleo bruto,60.6
+2023,IMBABURA,Tasa de empleo global,94.4
+2023,IMBABURA,Tasa de empleo no remunerado,10.0
+2023,IMBABURA,Tasa de otro empleo no pleno,34.4
+2023,IMBABURA,Tasa de participación bruta,47.3
+2023,IMBABURA,Tasa de participación global,64.2
+2023,IMBABURA,Tasa de subempleo,18.9
+2023,LOJA,Sector informal,62.2
+2023,LOJA,Tasa de desempleo,3.6
+2023,LOJA,Tasa de empleo adecuado,26.9
+2023,LOJA,Tasa de empleo bruto,68.5
+2023,LOJA,Tasa de empleo global,96.4
+2023,LOJA,Tasa de empleo no remunerado,17.5
+2023,LOJA,Tasa de otro empleo no pleno,31.3
+2023,LOJA,Tasa de participación bruta,52.9
+2023,LOJA,Tasa de participación global,71.0
+2023,LOJA,Tasa de subempleo,20.7
+2023,LOS RIOS,Sector informal,56.5
+2023,LOS RIOS,Tasa de desempleo,2.0
+2023,LOS RIOS,Tasa de empleo adecuado,32.7
+2023,LOS RIOS,Tasa de empleo bruto,56.0
+2023,LOS RIOS,Tasa de empleo global,98.0
+2023,LOS RIOS,Tasa de empleo no remunerado,4.5
+2023,LOS RIOS,Tasa de otro empleo no pleno,37.1
+2023,LOS RIOS,Tasa de participación bruta,41.1
+2023,LOS RIOS,Tasa de participación global,57.1
+2023,LOS RIOS,Tasa de subempleo,23.3
+2023,MANABI,Sector informal,59.8
+2023,MANABI,Tasa de desempleo,1.9
+2023,MANABI,Tasa de empleo adecuado,31.0
+2023,MANABI,Tasa de empleo bruto,55.3
+2023,MANABI,Tasa de empleo global,98.1
+2023,MANABI,Tasa de empleo no remunerado,5.5
+2023,MANABI,Tasa de otro empleo no pleno,36.5
+2023,MANABI,Tasa de participación bruta,41.6
+2023,MANABI,Tasa de participación global,56.4
+2023,MANABI,Tasa de subempleo,25.1
+2023,MORONA SANTIAGO,Sector informal,80.8
+2023,MORONA SANTIAGO,Tasa de desempleo,0.6
+2023,MORONA SANTIAGO,Tasa de empleo adecuado,16.6
+2023,MORONA SANTIAGO,Tasa de empleo bruto,84.4
+2023,MORONA SANTIAGO,Tasa de empleo global,99.4
+2023,MORONA SANTIAGO,Tasa de empleo no remunerado,31.8
+2023,MORONA SANTIAGO,Tasa de otro empleo no pleno,27.9
+2023,MORONA SANTIAGO,Tasa de participación bruta,45.3
+2023,MORONA SANTIAGO,Tasa de participación global,84.9
+2023,MORONA SANTIAGO,Tasa de subempleo,23.2
+2023,NACIONAL,Sector informal,52.5
+2023,NACIONAL,Tasa de desempleo,3.8
+2023,NACIONAL,Tasa de empleo adecuado,36.3
+2023,NACIONAL,Tasa de empleo bruto,62.2
+2023,NACIONAL,Tasa de empleo global,96.2
+2023,NACIONAL,Tasa de empleo no remunerado,9.9
+2023,NACIONAL,Tasa de otro empleo no pleno,30.2
+2023,NACIONAL,Tasa de participación bruta,46.1
+2023,NACIONAL,Tasa de participación global,64.7
+2023,NACIONAL,Tasa de subempleo,19.6
+2023,NAPO,Sector informal,86.3
+2023,NAPO,Tasa de desempleo,0.8
+2023,NAPO,Tasa de empleo adecuado,10.2
+2023,NAPO,Tasa de empleo bruto,91.3
+2023,NAPO,Tasa de empleo global,99.2
+2023,NAPO,Tasa de empleo no remunerado,36.7
+2023,NAPO,Tasa de otro empleo no pleno,28.9
+2023,NAPO,Tasa de participación bruta,48.5
+2023,NAPO,Tasa de participación global,92.0
+2023,NAPO,Tasa de subempleo,23.3
+2023,ORELLANA,Sector informal,79.5
+2023,ORELLANA,Tasa de desempleo,1.3
+2023,ORELLANA,Tasa de empleo adecuado,15.0
+2023,ORELLANA,Tasa de empleo bruto,90.1
+2023,ORELLANA,Tasa de empleo global,98.7
+2023,ORELLANA,Tasa de empleo no remunerado,36.8
+2023,ORELLANA,Tasa de otro empleo no pleno,25.6
+2023,ORELLANA,Tasa de participación bruta,51.9
+2023,ORELLANA,Tasa de participación global,91.2
+2023,ORELLANA,Tasa de subempleo,21.2
+2023,PASTAZA,Sector informal,84.1
+2023,PASTAZA,Tasa de desempleo,1.0
+2023,PASTAZA,Tasa de empleo adecuado,11.9
+2023,PASTAZA,Tasa de empleo bruto,90.4
+2023,PASTAZA,Tasa de empleo global,99.0
+2023,PASTAZA,Tasa de empleo no remunerado,40.0
+2023,PASTAZA,Tasa de otro empleo no pleno,30.7
+2023,PASTAZA,Tasa de participación bruta,44.7
+2023,PASTAZA,Tasa de participación global,91.3
+2023,PASTAZA,Tasa de subempleo,16.2
+2023,PICHINCHA,Sector informal,29.6
+2023,PICHINCHA,Tasa de desempleo,7.5
+2023,PICHINCHA,Tasa de empleo adecuado,53.6
+2023,PICHINCHA,Tasa de empleo bruto,59.0
+2023,PICHINCHA,Tasa de empleo global,92.5
+2023,PICHINCHA,Tasa de empleo no remunerado,4.1
+2023,PICHINCHA,Tasa de otro empleo no pleno,19.9
+2023,PICHINCHA,Tasa de participación bruta,48.4
+2023,PICHINCHA,Tasa de participación global,63.9
+2023,PICHINCHA,Tasa de subempleo,14.2
+2023,SANTA ELENA,Sector informal,62.0
+2023,SANTA ELENA,Tasa de desempleo,2.9
+2023,SANTA ELENA,Tasa de empleo adecuado,29.1
+2023,SANTA ELENA,Tasa de empleo bruto,52.0
+2023,SANTA ELENA,Tasa de empleo global,97.1
+2023,SANTA ELENA,Tasa de empleo no remunerado,4.1
+2023,SANTA ELENA,Tasa de otro empleo no pleno,36.4
+2023,SANTA ELENA,Tasa de participación bruta,36.7
+2023,SANTA ELENA,Tasa de participación global,53.5
+2023,SANTA ELENA,Tasa de subempleo,27.5
+2023,SANTO DOMINGO DE LOS TSACHILAS,Sector informal,55.0
+2023,SANTO DOMINGO DE LOS TSACHILAS,Tasa de desempleo,1.9
+2023,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo adecuado,31.7
+2023,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo bruto,60.6
+2023,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo global,98.1
+2023,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo no remunerado,6.0
+2023,SANTO DOMINGO DE LOS TSACHILAS,Tasa de otro empleo no pleno,40.3
+2023,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación bruta,42.5
+2023,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación global,61.8
+2023,SANTO DOMINGO DE LOS TSACHILAS,Tasa de subempleo,19.7
+2023,SUCUMBIOS,Sector informal,74.9
+2023,SUCUMBIOS,Tasa de desempleo,2.7
+2023,SUCUMBIOS,Tasa de empleo adecuado,21.0
+2023,SUCUMBIOS,Tasa de empleo bruto,72.6
+2023,SUCUMBIOS,Tasa de empleo global,97.3
+2023,SUCUMBIOS,Tasa de empleo no remunerado,26.3
+2023,SUCUMBIOS,Tasa de otro empleo no pleno,38.3
+2023,SUCUMBIOS,Tasa de participación bruta,39.2
+2023,SUCUMBIOS,Tasa de participación global,74.7
+2023,SUCUMBIOS,Tasa de subempleo,11.7
+2023,TUNGURAHUA,Sector informal,55.2
+2023,TUNGURAHUA,Tasa de desempleo,2.0
+2023,TUNGURAHUA,Tasa de empleo adecuado,29.0
+2023,TUNGURAHUA,Tasa de empleo bruto,79.8
+2023,TUNGURAHUA,Tasa de empleo global,98.0
+2023,TUNGURAHUA,Tasa de empleo no remunerado,15.5
+2023,TUNGURAHUA,Tasa de otro empleo no pleno,33.6
+2023,TUNGURAHUA,Tasa de participación bruta,61.1
+2023,TUNGURAHUA,Tasa de participación global,81.4
+2023,TUNGURAHUA,Tasa de subempleo,19.7
+2023,ZAMORA CHINCHIPE,Sector informal,69.9
+2023,ZAMORA CHINCHIPE,Tasa de desempleo,2.5
+2023,ZAMORA CHINCHIPE,Tasa de empleo adecuado,28.1
+2023,ZAMORA CHINCHIPE,Tasa de empleo bruto,71.6
+2023,ZAMORA CHINCHIPE,Tasa de empleo global,97.5
+2023,ZAMORA CHINCHIPE,Tasa de empleo no remunerado,18.7
+2023,ZAMORA CHINCHIPE,Tasa de otro empleo no pleno,30.1
+2023,ZAMORA CHINCHIPE,Tasa de participación bruta,48.0
+2023,ZAMORA CHINCHIPE,Tasa de participación global,73.5
+2023,ZAMORA CHINCHIPE,Tasa de subempleo,20.5
+2024,AZUAY,Sector informal,48.8
+2024,AZUAY,Tasa de desempleo,2.9
+2024,AZUAY,Tasa de empleo adecuado,41.3
+2024,AZUAY,Tasa de empleo bruto,69.4
+2024,AZUAY,Tasa de empleo global,97.1
+2024,AZUAY,Tasa de empleo no remunerado,8.5
+2024,AZUAY,Tasa de otro empleo no pleno,30.9
+2024,AZUAY,Tasa de participación bruta,48.9
+2024,AZUAY,Tasa de participación global,71.5
+2024,AZUAY,Tasa de subempleo,16.4
+2024,BOLIVAR,Sector informal,75.6
+2024,BOLIVAR,Tasa de desempleo,0.5
+2024,BOLIVAR,Tasa de empleo adecuado,19.6
+2024,BOLIVAR,Tasa de empleo bruto,60.9
+2024,BOLIVAR,Tasa de empleo global,99.5
+2024,BOLIVAR,Tasa de empleo no remunerado,19.4
+2024,BOLIVAR,Tasa de otro empleo no pleno,42.2
+2024,BOLIVAR,Tasa de participación bruta,43.1
+2024,BOLIVAR,Tasa de participación global,61.2
+2024,BOLIVAR,Tasa de subempleo,18.3
+2024,CARCHI,Sector informal,58.4
+2024,CARCHI,Tasa de desempleo,4.9
+2024,CARCHI,Tasa de empleo adecuado,26.4
+2024,CARCHI,Tasa de empleo bruto,64.7
+2024,CARCHI,Tasa de empleo global,95.1
+2024,CARCHI,Tasa de empleo no remunerado,12.2
+2024,CARCHI,Tasa de otro empleo no pleno,35.9
+2024,CARCHI,Tasa de participación bruta,47.0
+2024,CARCHI,Tasa de participación global,68.1
+2024,CARCHI,Tasa de subempleo,20.5
+2024,CAÑAR,Sector informal,58.8
+2024,CAÑAR,Tasa de desempleo,1.2
+2024,CAÑAR,Tasa de empleo adecuado,20.8
+2024,CAÑAR,Tasa de empleo bruto,79.2
+2024,CAÑAR,Tasa de empleo global,98.8
+2024,CAÑAR,Tasa de empleo no remunerado,27.1
+2024,CAÑAR,Tasa de otro empleo no pleno,33.7
+2024,CAÑAR,Tasa de participación bruta,48.5
+2024,CAÑAR,Tasa de participación global,80.1
+2024,CAÑAR,Tasa de subempleo,17.2
+2024,CHIMBORAZO,Sector informal,71.6
+2024,CHIMBORAZO,Tasa de desempleo,1.6
+2024,CHIMBORAZO,Tasa de empleo adecuado,19.3
+2024,CHIMBORAZO,Tasa de empleo bruto,84.0
+2024,CHIMBORAZO,Tasa de empleo global,98.4
+2024,CHIMBORAZO,Tasa de empleo no remunerado,26.9
+2024,CHIMBORAZO,Tasa de otro empleo no pleno,36.4
+2024,CHIMBORAZO,Tasa de participación bruta,60.7
+2024,CHIMBORAZO,Tasa de participación global,85.3
+2024,CHIMBORAZO,Tasa de subempleo,15.7
+2024,COTOPAXI,Sector informal,69.6
+2024,COTOPAXI,Tasa de desempleo,1.3
+2024,COTOPAXI,Tasa de empleo adecuado,21.2
+2024,COTOPAXI,Tasa de empleo bruto,87.8
+2024,COTOPAXI,Tasa de empleo global,98.7
+2024,COTOPAXI,Tasa de empleo no remunerado,27.8
+2024,COTOPAXI,Tasa de otro empleo no pleno,32.2
+2024,COTOPAXI,Tasa de participación bruta,58.9
+2024,COTOPAXI,Tasa de participación global,89.0
+2024,COTOPAXI,Tasa de subempleo,17.3
+2024,EL ORO,Sector informal,38.1
+2024,EL ORO,Tasa de desempleo,4.8
+2024,EL ORO,Tasa de empleo adecuado,43.1
+2024,EL ORO,Tasa de empleo bruto,62.3
+2024,EL ORO,Tasa de empleo global,95.2
+2024,EL ORO,Tasa de empleo no remunerado,4.4
+2024,EL ORO,Tasa de otro empleo no pleno,24.4
+2024,EL ORO,Tasa de participación bruta,46.5
+2024,EL ORO,Tasa de participación global,65.5
+2024,EL ORO,Tasa de subempleo,23.3
+2024,ESMERALDAS,Sector informal,65.0
+2024,ESMERALDAS,Tasa de desempleo,8.6
+2024,ESMERALDAS,Tasa de empleo adecuado,22.3
+2024,ESMERALDAS,Tasa de empleo bruto,54.8
+2024,ESMERALDAS,Tasa de empleo global,91.4
+2024,ESMERALDAS,Tasa de empleo no remunerado,10.8
+2024,ESMERALDAS,Tasa de otro empleo no pleno,34.3
+2024,ESMERALDAS,Tasa de participación bruta,39.2
+2024,ESMERALDAS,Tasa de participación global,59.9
+2024,ESMERALDAS,Tasa de subempleo,24.0
+2024,GALAPAGOS,Sector informal,15.3
+2024,GALAPAGOS,Tasa de desempleo,2.8
+2024,GALAPAGOS,Tasa de empleo adecuado,51.1
+2024,GALAPAGOS,Tasa de empleo bruto,66.1
+2024,GALAPAGOS,Tasa de empleo global,97.2
+2024,GALAPAGOS,Tasa de empleo no remunerado,5.1
+2024,GALAPAGOS,Tasa de otro empleo no pleno,33.2
+2024,GALAPAGOS,Tasa de participación bruta,50.0
+2024,GALAPAGOS,Tasa de participación global,68.0
+2024,GALAPAGOS,Tasa de subempleo,7.7
+2024,GUAYAS,Sector informal,51.5
+2024,GUAYAS,Tasa de desempleo,2.8
+2024,GUAYAS,Tasa de empleo adecuado,40.8
+2024,GUAYAS,Tasa de empleo bruto,55.5
+2024,GUAYAS,Tasa de empleo global,97.2
+2024,GUAYAS,Tasa de empleo no remunerado,2.9
+2024,GUAYAS,Tasa de otro empleo no pleno,27.3
+2024,GUAYAS,Tasa de participación bruta,41.4
+2024,GUAYAS,Tasa de participación global,57.1
+2024,GUAYAS,Tasa de subempleo,26.0
+2024,IMBABURA,Sector informal,55.1
+2024,IMBABURA,Tasa de desempleo,6.3
+2024,IMBABURA,Tasa de empleo adecuado,29.1
+2024,IMBABURA,Tasa de empleo bruto,59.5
+2024,IMBABURA,Tasa de empleo global,93.7
+2024,IMBABURA,Tasa de empleo no remunerado,8.7
+2024,IMBABURA,Tasa de otro empleo no pleno,36.0
+2024,IMBABURA,Tasa de participación bruta,46.8
+2024,IMBABURA,Tasa de participación global,63.5
+2024,IMBABURA,Tasa de subempleo,19.9
+2024,LOJA,Sector informal,60.0
+2024,LOJA,Tasa de desempleo,3.6
+2024,LOJA,Tasa de empleo adecuado,28.4
+2024,LOJA,Tasa de empleo bruto,68.4
+2024,LOJA,Tasa de empleo global,96.4
+2024,LOJA,Tasa de empleo no remunerado,16.0
+2024,LOJA,Tasa de otro empleo no pleno,32.4
+2024,LOJA,Tasa de participación bruta,53.2
+2024,LOJA,Tasa de participación global,70.9
+2024,LOJA,Tasa de subempleo,19.7
+2024,LOS RIOS,Sector informal,51.0
+2024,LOS RIOS,Tasa de desempleo,1.9
+2024,LOS RIOS,Tasa de empleo adecuado,36.3
+2024,LOS RIOS,Tasa de empleo bruto,54.3
+2024,LOS RIOS,Tasa de empleo global,98.1
+2024,LOS RIOS,Tasa de empleo no remunerado,4.9
+2024,LOS RIOS,Tasa de otro empleo no pleno,32.7
+2024,LOS RIOS,Tasa de participación bruta,40.3
+2024,LOS RIOS,Tasa de participación global,55.3
+2024,LOS RIOS,Tasa de subempleo,24.0
+2024,MANABI,Sector informal,64.4
+2024,MANABI,Tasa de desempleo,2.4
+2024,MANABI,Tasa de empleo adecuado,31.5
+2024,MANABI,Tasa de empleo bruto,53.0
+2024,MANABI,Tasa de empleo global,97.6
+2024,MANABI,Tasa de empleo no remunerado,4.6
+2024,MANABI,Tasa de otro empleo no pleno,34.2
+2024,MANABI,Tasa de participación bruta,39.8
+2024,MANABI,Tasa de participación global,54.3
+2024,MANABI,Tasa de subempleo,27.3
+2024,MORONA SANTIAGO,Sector informal,83.3
+2024,MORONA SANTIAGO,Tasa de desempleo,0.9
+2024,MORONA SANTIAGO,Tasa de empleo adecuado,14.6
+2024,MORONA SANTIAGO,Tasa de empleo bruto,83.8
+2024,MORONA SANTIAGO,Tasa de empleo global,99.1
+2024,MORONA SANTIAGO,Tasa de empleo no remunerado,35.3
+2024,MORONA SANTIAGO,Tasa de otro empleo no pleno,36.1
+2024,MORONA SANTIAGO,Tasa de participación bruta,45.4
+2024,MORONA SANTIAGO,Tasa de participación global,84.5
+2024,MORONA SANTIAGO,Tasa de subempleo,13.1
+2024,NACIONAL,Sector informal,52.4
+2024,NACIONAL,Tasa de desempleo,3.7
+2024,NACIONAL,Tasa de empleo adecuado,35.9
+2024,NACIONAL,Tasa de empleo bruto,61.8
+2024,NACIONAL,Tasa de empleo global,96.3
+2024,NACIONAL,Tasa de empleo no remunerado,9.5
+2024,NACIONAL,Tasa de otro empleo no pleno,29.8
+2024,NACIONAL,Tasa de participación bruta,45.7
+2024,NACIONAL,Tasa de participación global,64.3
+2024,NACIONAL,Tasa de subempleo,21.0
+2024,NAPO,Sector informal,77.7
+2024,NAPO,Tasa de desempleo,0.8
+2024,NAPO,Tasa de empleo adecuado,13.8
+2024,NAPO,Tasa de empleo bruto,89.2
+2024,NAPO,Tasa de empleo global,99.2
+2024,NAPO,Tasa de empleo no remunerado,34.5
+2024,NAPO,Tasa de otro empleo no pleno,28.4
+2024,NAPO,Tasa de participación bruta,57.7
+2024,NAPO,Tasa de participación global,89.9
+2024,NAPO,Tasa de subempleo,22.4
+2024,ORELLANA,Sector informal,83.0
+2024,ORELLANA,Tasa de desempleo,0.8
+2024,ORELLANA,Tasa de empleo adecuado,10.4
+2024,ORELLANA,Tasa de empleo bruto,92.9
+2024,ORELLANA,Tasa de empleo global,99.2
+2024,ORELLANA,Tasa de empleo no remunerado,38.5
+2024,ORELLANA,Tasa de otro empleo no pleno,29.4
+2024,ORELLANA,Tasa de participación bruta,49.0
+2024,ORELLANA,Tasa de participación global,93.7
+2024,ORELLANA,Tasa de subempleo,20.7
+2024,PASTAZA,Sector informal,70.3
+2024,PASTAZA,Tasa de desempleo,2.4
+2024,PASTAZA,Tasa de empleo adecuado,20.0
+2024,PASTAZA,Tasa de empleo bruto,85.9
+2024,PASTAZA,Tasa de empleo global,97.6
+2024,PASTAZA,Tasa de empleo no remunerado,27.4
+2024,PASTAZA,Tasa de otro empleo no pleno,30.6
+2024,PASTAZA,Tasa de participación bruta,53.9
+2024,PASTAZA,Tasa de participación global,88.0
+2024,PASTAZA,Tasa de subempleo,19.5
+2024,PICHINCHA,Sector informal,28.6
+2024,PICHINCHA,Tasa de desempleo,7.3
+2024,PICHINCHA,Tasa de empleo adecuado,51.2
+2024,PICHINCHA,Tasa de empleo bruto,60.6
+2024,PICHINCHA,Tasa de empleo global,92.7
+2024,PICHINCHA,Tasa de empleo no remunerado,4.0
+2024,PICHINCHA,Tasa de otro empleo no pleno,22.7
+2024,PICHINCHA,Tasa de participación bruta,48.4
+2024,PICHINCHA,Tasa de participación global,65.4
+2024,PICHINCHA,Tasa de subempleo,14.4
+2024,SANTA ELENA,Sector informal,65.8
+2024,SANTA ELENA,Tasa de desempleo,2.8
+2024,SANTA ELENA,Tasa de empleo adecuado,28.7
+2024,SANTA ELENA,Tasa de empleo bruto,50.9
+2024,SANTA ELENA,Tasa de empleo global,97.2
+2024,SANTA ELENA,Tasa de empleo no remunerado,3.1
+2024,SANTA ELENA,Tasa de otro empleo no pleno,33.5
+2024,SANTA ELENA,Tasa de participación bruta,35.4
+2024,SANTA ELENA,Tasa de participación global,52.4
+2024,SANTA ELENA,Tasa de subempleo,31.7
+2024,SANTO DOMINGO DE LOS TSACHILAS,Sector informal,61.1
+2024,SANTO DOMINGO DE LOS TSACHILAS,Tasa de desempleo,1.8
+2024,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo adecuado,31.5
+2024,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo bruto,56.9
+2024,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo global,98.2
+2024,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo no remunerado,6.9
+2024,SANTO DOMINGO DE LOS TSACHILAS,Tasa de otro empleo no pleno,33.8
+2024,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación bruta,39.3
+2024,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación global,57.9
+2024,SANTO DOMINGO DE LOS TSACHILAS,Tasa de subempleo,25.9
+2024,SUCUMBIOS,Sector informal,70.3
+2024,SUCUMBIOS,Tasa de desempleo,4.7
+2024,SUCUMBIOS,Tasa de empleo adecuado,20.7
+2024,SUCUMBIOS,Tasa de empleo bruto,63.5
+2024,SUCUMBIOS,Tasa de empleo global,95.3
+2024,SUCUMBIOS,Tasa de empleo no remunerado,17.0
+2024,SUCUMBIOS,Tasa de otro empleo no pleno,40.9
+2024,SUCUMBIOS,Tasa de participación bruta,41.2
+2024,SUCUMBIOS,Tasa de participación global,66.6
+2024,SUCUMBIOS,Tasa de subempleo,16.8
+2024,TUNGURAHUA,Sector informal,50.5
+2024,TUNGURAHUA,Tasa de desempleo,2.1
+2024,TUNGURAHUA,Tasa de empleo adecuado,30.0
+2024,TUNGURAHUA,Tasa de empleo bruto,81.0
+2024,TUNGURAHUA,Tasa de empleo global,97.9
+2024,TUNGURAHUA,Tasa de empleo no remunerado,15.1
+2024,TUNGURAHUA,Tasa de otro empleo no pleno,31.5
+2024,TUNGURAHUA,Tasa de participación bruta,62.2
+2024,TUNGURAHUA,Tasa de participación global,82.8
+2024,TUNGURAHUA,Tasa de subempleo,21.0
+2024,ZAMORA CHINCHIPE,Sector informal,72.4
+2024,ZAMORA CHINCHIPE,Tasa de desempleo,2.6
+2024,ZAMORA CHINCHIPE,Tasa de empleo adecuado,25.3
+2024,ZAMORA CHINCHIPE,Tasa de empleo bruto,75.1
+2024,ZAMORA CHINCHIPE,Tasa de empleo global,97.4
+2024,ZAMORA CHINCHIPE,Tasa de empleo no remunerado,22.6
+2024,ZAMORA CHINCHIPE,Tasa de otro empleo no pleno,35.4
+2024,ZAMORA CHINCHIPE,Tasa de participación bruta,49.4
+2024,ZAMORA CHINCHIPE,Tasa de participación global,77.1
+2024,ZAMORA CHINCHIPE,Tasa de subempleo,14.1
+2025,AZUAY,Sector informal,47.2
+2025,AZUAY,Tasa de desempleo,2.5
+2025,AZUAY,Tasa de empleo adecuado,44.9
+2025,AZUAY,Tasa de empleo bruto,67.5
+2025,AZUAY,Tasa de empleo global,97.5
+2025,AZUAY,Tasa de empleo no remunerado,9.9
+2025,AZUAY,Tasa de otro empleo no pleno,32.7
+2025,AZUAY,Tasa de participación bruta,50.6
+2025,AZUAY,Tasa de participación global,69.3
+2025,AZUAY,Tasa de subempleo,10.0
+2025,BOLIVAR,Sector informal,77.2
+2025,BOLIVAR,Tasa de desempleo,1.2
+2025,BOLIVAR,Tasa de empleo adecuado,24.9
+2025,BOLIVAR,Tasa de empleo bruto,57.8
+2025,BOLIVAR,Tasa de empleo global,98.8
+2025,BOLIVAR,Tasa de empleo no remunerado,14.6
+2025,BOLIVAR,Tasa de otro empleo no pleno,38.6
+2025,BOLIVAR,Tasa de participación bruta,44.2
+2025,BOLIVAR,Tasa de participación global,58.4
+2025,BOLIVAR,Tasa de subempleo,20.3
+2025,CARCHI,Sector informal,60.4
+2025,CARCHI,Tasa de desempleo,4.9
+2025,CARCHI,Tasa de empleo adecuado,24.4
+2025,CARCHI,Tasa de empleo bruto,61.8
+2025,CARCHI,Tasa de empleo global,95.1
+2025,CARCHI,Tasa de empleo no remunerado,18.2
+2025,CARCHI,Tasa de otro empleo no pleno,37.5
+2025,CARCHI,Tasa de participación bruta,46.5
+2025,CARCHI,Tasa de participación global,64.9
+2025,CARCHI,Tasa de subempleo,15.0
+2025,CAÑAR,Sector informal,56.4
+2025,CAÑAR,Tasa de desempleo,3.6
+2025,CAÑAR,Tasa de empleo adecuado,31.7
+2025,CAÑAR,Tasa de empleo bruto,69.2
+2025,CAÑAR,Tasa de empleo global,96.4
+2025,CAÑAR,Tasa de empleo no remunerado,13.5
+2025,CAÑAR,Tasa de otro empleo no pleno,37.5
+2025,CAÑAR,Tasa de participación bruta,52.0
+2025,CAÑAR,Tasa de participación global,71.7
+2025,CAÑAR,Tasa de subempleo,13.8
+2025,CHIMBORAZO,Sector informal,68.1
+2025,CHIMBORAZO,Tasa de desempleo,1.8
+2025,CHIMBORAZO,Tasa de empleo adecuado,21.6
+2025,CHIMBORAZO,Tasa de empleo bruto,82.5
+2025,CHIMBORAZO,Tasa de empleo global,98.2
+2025,CHIMBORAZO,Tasa de empleo no remunerado,22.8
+2025,CHIMBORAZO,Tasa de otro empleo no pleno,35.0
+2025,CHIMBORAZO,Tasa de participación bruta,60.6
+2025,CHIMBORAZO,Tasa de participación global,84.0
+2025,CHIMBORAZO,Tasa de subempleo,18.6
+2025,COTOPAXI,Sector informal,63.1
+2025,COTOPAXI,Tasa de desempleo,2.1
+2025,COTOPAXI,Tasa de empleo adecuado,25.7
+2025,COTOPAXI,Tasa de empleo bruto,83.6
+2025,COTOPAXI,Tasa de empleo global,97.9
+2025,COTOPAXI,Tasa de empleo no remunerado,22.4
+2025,COTOPAXI,Tasa de otro empleo no pleno,29.0
+2025,COTOPAXI,Tasa de participación bruta,62.4
+2025,COTOPAXI,Tasa de participación global,85.4
+2025,COTOPAXI,Tasa de subempleo,20.5
+2025,EL ORO,Sector informal,43.3
+2025,EL ORO,Tasa de desempleo,3.9
+2025,EL ORO,Tasa de empleo adecuado,42.6
+2025,EL ORO,Tasa de empleo bruto,62.5
+2025,EL ORO,Tasa de empleo global,96.1
+2025,EL ORO,Tasa de empleo no remunerado,5.7
+2025,EL ORO,Tasa de otro empleo no pleno,27.3
+2025,EL ORO,Tasa de participación bruta,46.6
+2025,EL ORO,Tasa de participación global,65.1
+2025,EL ORO,Tasa de subempleo,20.5
+2025,ESMERALDAS,Sector informal,61.5
+2025,ESMERALDAS,Tasa de desempleo,9.1
+2025,ESMERALDAS,Tasa de empleo adecuado,25.0
+2025,ESMERALDAS,Tasa de empleo bruto,53.0
+2025,ESMERALDAS,Tasa de empleo global,90.9
+2025,ESMERALDAS,Tasa de empleo no remunerado,7.0
+2025,ESMERALDAS,Tasa de otro empleo no pleno,36.3
+2025,ESMERALDAS,Tasa de participación bruta,39.1
+2025,ESMERALDAS,Tasa de participación global,58.3
+2025,ESMERALDAS,Tasa de subempleo,22.6
+2025,GALAPAGOS,Sector informal,16.2
+2025,GALAPAGOS,Tasa de desempleo,3.1
+2025,GALAPAGOS,Tasa de empleo adecuado,59.6
+2025,GALAPAGOS,Tasa de empleo bruto,62.1
+2025,GALAPAGOS,Tasa de empleo global,96.9
+2025,GALAPAGOS,Tasa de empleo no remunerado,3.2
+2025,GALAPAGOS,Tasa de otro empleo no pleno,27.4
+2025,GALAPAGOS,Tasa de participación bruta,48.0
+2025,GALAPAGOS,Tasa de participación global,64.1
+2025,GALAPAGOS,Tasa de subempleo,6.8
+2025,GUAYAS,Sector informal,51.9
+2025,GUAYAS,Tasa de desempleo,2.5
+2025,GUAYAS,Tasa de empleo adecuado,41.3
+2025,GUAYAS,Tasa de empleo bruto,56.0
+2025,GUAYAS,Tasa de empleo global,97.5
+2025,GUAYAS,Tasa de empleo no remunerado,2.9
+2025,GUAYAS,Tasa de otro empleo no pleno,30.0
+2025,GUAYAS,Tasa de participación bruta,39.9
+2025,GUAYAS,Tasa de participación global,57.5
+2025,GUAYAS,Tasa de subempleo,22.9
+2025,IMBABURA,Sector informal,54.2
+2025,IMBABURA,Tasa de desempleo,6.1
+2025,IMBABURA,Tasa de empleo adecuado,29.3
+2025,IMBABURA,Tasa de empleo bruto,59.9
+2025,IMBABURA,Tasa de empleo global,93.9
+2025,IMBABURA,Tasa de empleo no remunerado,8.0
+2025,IMBABURA,Tasa de otro empleo no pleno,38.0
+2025,IMBABURA,Tasa de participación bruta,46.5
+2025,IMBABURA,Tasa de participación global,63.8
+2025,IMBABURA,Tasa de subempleo,18.6
+2025,LOJA,Sector informal,60.0
+2025,LOJA,Tasa de desempleo,4.0
+2025,LOJA,Tasa de empleo adecuado,26.8
+2025,LOJA,Tasa de empleo bruto,65.0
+2025,LOJA,Tasa de empleo global,96.0
+2025,LOJA,Tasa de empleo no remunerado,16.2
+2025,LOJA,Tasa de otro empleo no pleno,38.7
+2025,LOJA,Tasa de participación bruta,49.2
+2025,LOJA,Tasa de participación global,67.7
+2025,LOJA,Tasa de subempleo,14.2
+2025,LOS RIOS,Sector informal,51.4
+2025,LOS RIOS,Tasa de desempleo,1.7
+2025,LOS RIOS,Tasa de empleo adecuado,32.5
+2025,LOS RIOS,Tasa de empleo bruto,57.6
+2025,LOS RIOS,Tasa de empleo global,98.3
+2025,LOS RIOS,Tasa de empleo no remunerado,3.3
+2025,LOS RIOS,Tasa de otro empleo no pleno,34.1
+2025,LOS RIOS,Tasa de participación bruta,41.7
+2025,LOS RIOS,Tasa de participación global,58.6
+2025,LOS RIOS,Tasa de subempleo,28.4
+2025,MANABI,Sector informal,61.7
+2025,MANABI,Tasa de desempleo,2.5
+2025,MANABI,Tasa de empleo adecuado,29.3
+2025,MANABI,Tasa de empleo bruto,55.9
+2025,MANABI,Tasa de empleo global,97.5
+2025,MANABI,Tasa de empleo no remunerado,4.9
+2025,MANABI,Tasa de otro empleo no pleno,34.5
+2025,MANABI,Tasa de participación bruta,41.9
+2025,MANABI,Tasa de participación global,57.3
+2025,MANABI,Tasa de subempleo,28.5
+2025,MORONA SANTIAGO,Sector informal,87.4
+2025,MORONA SANTIAGO,Tasa de desempleo,0.1
+2025,MORONA SANTIAGO,Tasa de empleo adecuado,9.8
+2025,MORONA SANTIAGO,Tasa de empleo bruto,89.2
+2025,MORONA SANTIAGO,Tasa de empleo global,99.9
+2025,MORONA SANTIAGO,Tasa de empleo no remunerado,42.0
+2025,MORONA SANTIAGO,Tasa de otro empleo no pleno,36.6
+2025,MORONA SANTIAGO,Tasa de participación bruta,41.4
+2025,MORONA SANTIAGO,Tasa de participación global,89.4
+2025,MORONA SANTIAGO,Tasa de subempleo,11.5
+2025,NACIONAL,Sector informal,51.5
+2025,NACIONAL,Tasa de desempleo,3.6
+2025,NACIONAL,Tasa de empleo adecuado,37.1
+2025,NACIONAL,Tasa de empleo bruto,62.0
+2025,NACIONAL,Tasa de empleo global,96.4
+2025,NACIONAL,Tasa de empleo no remunerado,8.8
+2025,NACIONAL,Tasa de otro empleo no pleno,30.8
+2025,NACIONAL,Tasa de participación bruta,45.7
+2025,NACIONAL,Tasa de participación global,64.3
+2025,NACIONAL,Tasa de subempleo,19.4
+2025,NAPO,Sector informal,81.5
+2025,NAPO,Tasa de desempleo,1.2
+2025,NAPO,Tasa de empleo adecuado,11.9
+2025,NAPO,Tasa de empleo bruto,89.5
+2025,NAPO,Tasa de empleo global,98.8
+2025,NAPO,Tasa de empleo no remunerado,34.3
+2025,NAPO,Tasa de otro empleo no pleno,27.3
+2025,NAPO,Tasa de participación bruta,55.4
+2025,NAPO,Tasa de participación global,90.5
+2025,NAPO,Tasa de subempleo,25.3
+2025,ORELLANA,Sector informal,77.1
+2025,ORELLANA,Tasa de desempleo,1.1
+2025,ORELLANA,Tasa de empleo adecuado,17.8
+2025,ORELLANA,Tasa de empleo bruto,90.1
+2025,ORELLANA,Tasa de empleo global,98.9
+2025,ORELLANA,Tasa de empleo no remunerado,37.9
+2025,ORELLANA,Tasa de otro empleo no pleno,26.6
+2025,ORELLANA,Tasa de participación bruta,55.2
+2025,ORELLANA,Tasa de participación global,91.0
+2025,ORELLANA,Tasa de subempleo,16.5
+2025,PASTAZA,Sector informal,66.3
+2025,PASTAZA,Tasa de desempleo,2.1
+2025,PASTAZA,Tasa de empleo adecuado,24.1
+2025,PASTAZA,Tasa de empleo bruto,84.3
+2025,PASTAZA,Tasa de empleo global,97.9
+2025,PASTAZA,Tasa de empleo no remunerado,24.0
+2025,PASTAZA,Tasa de otro empleo no pleno,30.0
+2025,PASTAZA,Tasa de participación bruta,56.2
+2025,PASTAZA,Tasa de participación global,86.1
+2025,PASTAZA,Tasa de subempleo,19.7
+2025,PICHINCHA,Sector informal,28.4
+2025,PICHINCHA,Tasa de desempleo,6.6
+2025,PICHINCHA,Tasa de empleo adecuado,53.0
+2025,PICHINCHA,Tasa de empleo bruto,61.0
+2025,PICHINCHA,Tasa de empleo global,93.4
+2025,PICHINCHA,Tasa de empleo no remunerado,4.3
+2025,PICHINCHA,Tasa de otro empleo no pleno,22.9
+2025,PICHINCHA,Tasa de participación bruta,48.4
+2025,PICHINCHA,Tasa de participación global,65.3
+2025,PICHINCHA,Tasa de subempleo,13.0
+2025,SANTA ELENA,Sector informal,62.9
+2025,SANTA ELENA,Tasa de desempleo,2.0
+2025,SANTA ELENA,Tasa de empleo adecuado,31.5
+2025,SANTA ELENA,Tasa de empleo bruto,51.4
+2025,SANTA ELENA,Tasa de empleo global,98.0
+2025,SANTA ELENA,Tasa de empleo no remunerado,3.6
+2025,SANTA ELENA,Tasa de otro empleo no pleno,35.4
+2025,SANTA ELENA,Tasa de participación bruta,36.4
+2025,SANTA ELENA,Tasa de participación global,52.5
+2025,SANTA ELENA,Tasa de subempleo,27.2
+2025,SANTO DOMINGO DE LOS TSACHILAS,Sector informal,54.6
+2025,SANTO DOMINGO DE LOS TSACHILAS,Tasa de desempleo,1.3
+2025,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo adecuado,39.4
+2025,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo bruto,58.4
+2025,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo global,98.7
+2025,SANTO DOMINGO DE LOS TSACHILAS,Tasa de empleo no remunerado,5.3
+2025,SANTO DOMINGO DE LOS TSACHILAS,Tasa de otro empleo no pleno,34.7
+2025,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación bruta,41.1
+2025,SANTO DOMINGO DE LOS TSACHILAS,Tasa de participación global,59.2
+2025,SANTO DOMINGO DE LOS TSACHILAS,Tasa de subempleo,18.8
+2025,SUCUMBIOS,Sector informal,61.5
+2025,SUCUMBIOS,Tasa de desempleo,6.5
+2025,SUCUMBIOS,Tasa de empleo adecuado,27.6
+2025,SUCUMBIOS,Tasa de empleo bruto,60.8
+2025,SUCUMBIOS,Tasa de empleo global,93.5
+2025,SUCUMBIOS,Tasa de empleo no remunerado,14.6
+2025,SUCUMBIOS,Tasa de otro empleo no pleno,35.6
+2025,SUCUMBIOS,Tasa de participación bruta,43.2
+2025,SUCUMBIOS,Tasa de participación global,65.1
+2025,SUCUMBIOS,Tasa de subempleo,15.7
+2025,TUNGURAHUA,Sector informal,52.0
+2025,TUNGURAHUA,Tasa de desempleo,1.9
+2025,TUNGURAHUA,Tasa de empleo adecuado,30.5
+2025,TUNGURAHUA,Tasa de empleo bruto,78.8
+2025,TUNGURAHUA,Tasa de empleo global,98.1
+2025,TUNGURAHUA,Tasa de empleo no remunerado,15.8
+2025,TUNGURAHUA,Tasa de otro empleo no pleno,31.6
+2025,TUNGURAHUA,Tasa de participación bruta,59.0
+2025,TUNGURAHUA,Tasa de participación global,80.4
+2025,TUNGURAHUA,Tasa de subempleo,19.4
+2025,ZAMORA CHINCHIPE,Sector informal,63.3
+2025,ZAMORA CHINCHIPE,Tasa de desempleo,1.6
+2025,ZAMORA CHINCHIPE,Tasa de empleo adecuado,32.1
+2025,ZAMORA CHINCHIPE,Tasa de empleo bruto,75.6
+2025,ZAMORA CHINCHIPE,Tasa de empleo global,98.4
+2025,ZAMORA CHINCHIPE,Tasa de empleo no remunerado,19.6
+2025,ZAMORA CHINCHIPE,Tasa de otro empleo no pleno,32.0
+2025,ZAMORA CHINCHIPE,Tasa de participación bruta,48.9
+2025,ZAMORA CHINCHIPE,Tasa de participación global,76.8
+2025,ZAMORA CHINCHIPE,Tasa de subempleo,14.7
